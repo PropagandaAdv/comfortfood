@@ -1,0 +1,174 @@
+{
+  "number": 9,
+  "date": "2026-12-21",
+  "weekday": "lunedì",
+  "title": "Mandorle caramellate alla cannella",
+  "slug": "mandorle-caramellate-alla-cannella",
+  "category": "idea regalo",
+  "base": "frutta secca",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 3,
+    "cook": 19,
+    "rest": 20,
+    "total": 42
+  },
+  "servings": 6,
+  "servings_label": "6 sacchetti (circa 55 g l'uno)",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il regalo last minute che sa di Natale",
+      "title": "Mandorle caramellate alla cannella",
+      "badge": "⏱ 42 min · Facile",
+      "text": "Il regalo last minute che sa di Natale\nMandorle caramellate alla cannella\n⏱ 42 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 3 min\nCottura: 19 min\nRiposo: 20 min\nPorzioni: 6 sacchetti (circa 55 g l'uno)\nDifficoltà: Facile\nTempo totale: 42 min",
+      "items": {
+        "prep": "3 min",
+        "cook": "19 min",
+        "rest": "20 min",
+        "servings": "6 sacchetti (circa 55 g l'uno)",
+        "difficulty": "Facile",
+        "total": "42 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 6 sacchetti (circa 55 g l'uno)\n250 g · mandorle intere pelate\n100 g · zucchero\n40 ml · acqua\n3 g · cannella in polvere\n1 g · sale",
+      "items": [
+        {
+          "qty": "250 g",
+          "name": "mandorle intere pelate",
+          "kw": [
+            "mandorle"
+          ]
+        },
+        {
+          "qty": "100 g",
+          "name": "zucchero",
+          "kw": [
+            "zucchero"
+          ]
+        },
+        {
+          "qty": "40 ml",
+          "name": "acqua",
+          "kw": [
+            "acqua"
+          ]
+        },
+        {
+          "qty": "3 g",
+          "name": "cannella in polvere",
+          "kw": [
+            "cannella"
+          ]
+        },
+        {
+          "qty": "1 g",
+          "name": "sale",
+          "kw": [
+            "sale"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Tostate le mandorle in una padella larga a fuoco medio, mescolando spesso. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "cook",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Tostate le mandorle in una padella larga a fuoco medio, mescolando spesso."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Unite zucchero, acqua e sale. Mescolate finché lo zucchero cristallizza e diventa sabbioso, avvolgendo le mandorle. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Unite zucchero, acqua e sale. Mescolate finché lo zucchero cristallizza e diventa sabbioso, avvolgendo le mandorle."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Proseguite finché lo zucchero si scioglie e diventa color nocciola. Unite la cannella. Attenzione: il caramello è bollente, non toccatelo. (⏱ 4 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 4,
+          "time": "4 min",
+          "text": "Proseguite finché lo zucchero si scioglie e diventa color nocciola. Unite la cannella. Attenzione: il caramello è bollente, non toccatelo."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Versate su carta forno e separate le mandorle con due cucchiai. (⏱ 3 min)\n5. Lasciate raffreddare e riempite i sacchetti. (⏱ 20 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "prep",
+          "minutes": 3,
+          "time": "3 min",
+          "text": "Versate su carta forno e separate le mandorle con due cucchiai."
+        },
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 20,
+          "time": "20 min",
+          "text": "Lasciate raffreddare e riempite i sacchetti."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nUsate una padella larga: le mandorle si caramellano in modo uniforme e non si attaccano tra loro.\nL'errore da evitare\nNon toccate il caramello e non lasciate la padella incustodita: scotta e scurisce in pochi secondi.\nConservazione\n2 settimane in sacchetto o scatola ben chiusi, in luogo fresco e asciutto.",
+      "items": {
+        "tip": "Usate una padella larga: le mandorle si caramellano in modo uniforme e non si attaccano tra loro.",
+        "error": "Non toccate il caramello e non lasciate la padella incustodita: scotta e scurisce in pochi secondi.",
+        "storage": "2 settimane in sacchetto o scatola ben chiusi, in luogo fresco e asciutto."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Mandorle caramellate alla cannella: il profumo dei mercatini di Natale, a casa tua 🌰\nSolo 5 ingredienti, meno di un'ora e un cono di carta con un fiocco: il regalo last minute che sembra comprato in pasticceria.\nSalvale per gli ultimi regali 🔖\nA chi le doneresti? Scrivilo nei commenti!",
+  "caption_tiktok": "Mandorle caramellate alla cannella 🌰 5 ingredienti, meno di un'ora e il regalo last minute è pronto. Salvale! 🔖 A chi le regali?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#ideeregalo",
+    "#regalifattiincasa",
+    "#mandorlecaramellate",
+    "#regalidinatale",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "caramelized cinnamon almonds in a kraft paper cone bag tied with twine, a few almonds spilled on a cream linen cloth, wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

@@ -1,0 +1,209 @@
+{
+  "number": 4,
+  "date": "2026-12-10",
+  "weekday": "giovedì",
+  "title": "Involtini di tacchino con prugne e speck",
+  "slug": "involtini-di-tacchino-prugne-e-speck",
+  "category": "secondo",
+  "base": "tacchino",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 20,
+    "cook": 25,
+    "rest": 5,
+    "total": 50
+  },
+  "servings": 4,
+  "servings_label": "4 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il secondo di festa che sembra da ristorante",
+      "title": "Involtini di tacchino con prugne e speck",
+      "badge": "⏱ 50 min · Facile",
+      "text": "Il secondo di festa che sembra da ristorante\nInvoltini di tacchino con prugne e speck\n⏱ 50 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 20 min\nCottura: 25 min\nRiposo: 5 min\nPorzioni: 4 porzioni\nDifficoltà: Facile\nTempo totale: 50 min",
+      "items": {
+        "prep": "20 min",
+        "cook": "25 min",
+        "rest": "5 min",
+        "servings": "4 porzioni",
+        "difficulty": "Facile",
+        "total": "50 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 4 porzioni\n8 · fettine di fesa di tacchino (400 g)\n8 · fette di speck (100 g)\n8 · prugne secche denocciolate (80 g)\n8 · foglie di salvia\n30 g · farina 00\n30 g · burro\n15 ml · olio extravergine d'oliva\n100 ml · vino bianco secco\n100 ml · brodo caldo\nq.b. · sale e pepe",
+      "items": [
+        {
+          "qty": "8",
+          "name": "fettine di fesa di tacchino (400 g)",
+          "kw": [
+            "fettine"
+          ]
+        },
+        {
+          "qty": "8",
+          "name": "fette di speck (100 g)",
+          "kw": [
+            "speck"
+          ]
+        },
+        {
+          "qty": "8",
+          "name": "prugne secche denocciolate (80 g)",
+          "kw": [
+            "prugna"
+          ]
+        },
+        {
+          "qty": "8",
+          "name": "foglie di salvia",
+          "kw": [
+            "salvia"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "farina 00",
+          "kw": [
+            "infarinate"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "burro",
+          "kw": [
+            "burro"
+          ]
+        },
+        {
+          "qty": "15 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "100 ml",
+          "name": "vino bianco secco",
+          "kw": [
+            "vino"
+          ]
+        },
+        {
+          "qty": "100 ml",
+          "name": "brodo caldo",
+          "kw": [
+            "brodo"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "salate"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Battete le fettine, salatele appena e mettete su ognuna speck, una prugna e una foglia di salvia. (⏱ 15 min)\n2. Arrotolate, chiudete con uno stecchino e infarinate. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Battete le fettine, salatele appena e mettete su ognuna speck, una prugna e una foglia di salvia."
+        },
+        {
+          "n": 2,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Arrotolate, chiudete con uno stecchino e infarinate."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Fate sciogliere burro e olio e rosolate gli involtini girandoli. Attenzione: il grasso caldo schizza. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Fate sciogliere burro e olio e rosolate gli involtini girandoli. Attenzione: il grasso caldo schizza."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Sfumate con il vino e fatelo evaporare. Aggiungete il brodo, coprite e cuocete a fuoco dolce. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Sfumate con il vino e fatelo evaporare. Aggiungete il brodo, coprite e cuocete a fuoco dolce."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Togliete gli stecchini, spegnete e lasciate riposare coperti. Servite con il sugo di cottura. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Togliete gli stecchini, spegnete e lasciate riposare coperti. Servite con il sugo di cottura."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nBattete le fettine sottili e regolari: cuociono insieme e restano morbide.\nL'errore da evitare\nNon cuocete a fuoco alto: il tacchino diventa asciutto. Salate poco, speck e brodo sono già sapidi.\nConservazione\n2 giorni in frigorifero con il sugo; scaldate coperti a fuoco dolce con un goccio di brodo.",
+      "items": {
+        "tip": "Battete le fettine sottili e regolari: cuociono insieme e restano morbide.",
+        "error": "Non cuocete a fuoco alto: il tacchino diventa asciutto. Salate poco, speck e brodo sono già sapidi.",
+        "storage": "2 giorni in frigorifero con il sugo; scaldate coperti a fuoco dolce con un goccio di brodo."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Tacchino morbidissimo, prugne dolci e speck sfiziosi: un secondo che sa di festa ma si fa in 50 minuti 🦃\nPochi passaggi, una sola padella e un sugo da scarpetta. Ideale per la cena della domenica o per un pranzo con gli ospiti.\nSalvala per quando ti serve un secondo che fa bella figura 🔖\nPrugne sì o no? Raccontaci la tua versione!",
+  "caption_tiktok": "Involtini di tacchino con prugne e speck 🦃 una sola padella, 50 minuti, sugo da scarpetta. Salvali! 🔖 Prugne sì o no?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#secondipiatti",
+    "#tacchino",
+    "#ricettedinatale",
+    "#cenadinatale",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa"
+  ],
+  "cover_image_prompt": "turkey involtini with prunes and speck, one sliced to show the filling, glossy pan sauce and fresh sage leaves, in a rustic pan on a wooden surface; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

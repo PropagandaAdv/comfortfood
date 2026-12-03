@@ -1,0 +1,161 @@
+{
+  "number": 15,
+  "date": "2026-12-28",
+  "weekday": "lunedì",
+  "title": "Toast di panettone con prosciutto e formaggio",
+  "slug": "toast-di-panettone-con-prosciutto-e-formaggio",
+  "category": "riciclo avanzi",
+  "base": "panettone",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 7,
+    "cook": 8,
+    "rest": 2,
+    "total": 17
+  },
+  "servings": 4,
+  "servings_label": "4 toast",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Panettone avanzato? Provalo in versione salata",
+      "title": "Toast di panettone con prosciutto e formaggio",
+      "badge": "⏱ 17 min · Facile",
+      "text": "Panettone avanzato? Provalo in versione salata\nToast di panettone con prosciutto e formaggio\n⏱ 17 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 7 min\nCottura: 8 min\nRiposo: 2 min\nPorzioni: 4 toast\nDifficoltà: Facile\nTempo totale: 17 min",
+      "items": {
+        "prep": "7 min",
+        "cook": "8 min",
+        "rest": "2 min",
+        "servings": "4 toast",
+        "difficulty": "Facile",
+        "total": "17 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 4 toast\n8 · fette di panettone da 1 cm (circa 320 g)\n4 · fette di prosciutto cotto (80 g)\n4 · fette di scamorza (120 g)\n20 g · burro",
+      "items": [
+        {
+          "qty": "8",
+          "name": "fette di panettone da 1 cm (circa 320 g)",
+          "kw": [
+            "panettone"
+          ]
+        },
+        {
+          "qty": "4",
+          "name": "fette di prosciutto cotto (80 g)",
+          "kw": [
+            "prosciutto"
+          ]
+        },
+        {
+          "qty": "4",
+          "name": "fette di scamorza (120 g)",
+          "kw": [
+            "scamorza"
+          ]
+        },
+        {
+          "qty": "20 g",
+          "name": "burro",
+          "kw": [
+            "burro"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Tagliate il panettone in 8 fette da 1 cm. (⏱ 3 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 3,
+          "time": "3 min",
+          "text": "Tagliate il panettone in 8 fette da 1 cm."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Farcite 4 fette con prosciutto cotto e scamorza, poi chiudete con le altre 4 fette. (⏱ 4 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "prep",
+          "minutes": 4,
+          "time": "4 min",
+          "text": "Farcite 4 fette con prosciutto cotto e scamorza, poi chiudete con le altre 4 fette."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Scaldate il burro in padella a fuoco medio-basso e tostate i toast 4 minuti per lato. Attenzione: il burro caldo schizza. (⏱ 8 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Scaldate il burro in padella a fuoco medio-basso e tostate i toast 4 minuti per lato. Attenzione: il burro caldo schizza."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Lasciate intiepidire due minuti: il formaggio si compatta. Tagliate in diagonale e servite. (⏱ 2 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "rest",
+          "minutes": 2,
+          "time": "2 min",
+          "text": "Lasciate intiepidire due minuti: il formaggio si compatta. Tagliate in diagonale e servite."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nPremete con la spatola: il formaggio fonde e il panettone si caramella leggermente.\nL'errore da evitare\nNon usate il fuoco alto: lo zucchero del panettone brucia prima che il formaggio si sciolga.\nConservazione\nMeglio appena fatti: non si conservano.",
+      "items": {
+        "tip": "Premete con la spatola: il formaggio fonde e il panettone si caramella leggermente.",
+        "error": "Non usate il fuoco alto: lo zucchero del panettone brucia prima che il formaggio si sciolga.",
+        "storage": "Meglio appena fatti: non si conservano."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il panettone avanzato non va buttato: diventa un toast dolce-salato che sorprende 🥪\nPrimo morso dolce, poi prosciutto e formaggio filante. Una colazione, uno spuntino o un antipasto furbo per il 28.\nSalvalo per l'ultimo panettone in dispensa 🔖\nDolce e salato insieme: ti piace o ti sembra strano? Scrivilo nei commenti!",
+  "caption_tiktok": "Panettone avanzato? Toast dolce-salato 🥪 prosciutto, scamorza e burro: pronto in meno di 20 minuti. Salvalo 🔖 Strano o geniale?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#riciclo",
+    "#avanzi",
+    "#panettone",
+    "#ricettefacili",
+    "#idee",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "a grilled panettone toast sandwich cut diagonally showing melted cheese and ham, golden crust, on a wooden board with a linen napkin; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

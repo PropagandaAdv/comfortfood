@@ -1,0 +1,196 @@
+{
+  "number": 16,
+  "date": "2026-12-30",
+  "weekday": "mercoledì",
+  "title": "Cotechino e lenticchie",
+  "slug": "cotechino-e-lenticchie",
+  "category": "secondo",
+  "base": "cotechino",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 10,
+    "cook": 68,
+    "rest": 5,
+    "total": 83
+  },
+  "servings": 6,
+  "servings_label": "6 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Cotechino e lenticchie per un anno fortunato",
+      "title": "Cotechino e lenticchie",
+      "badge": "⏱ 1 h 23 min · Facile",
+      "text": "Cotechino e lenticchie per un anno fortunato\nCotechino e lenticchie\n⏱ 1 h 23 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 10 min\nCottura: 1 h 08 min\nRiposo: 5 min\nPorzioni: 6 porzioni\nDifficoltà: Facile\nTempo totale: 1 h 23 min",
+      "items": {
+        "prep": "10 min",
+        "cook": "1 h 08 min",
+        "rest": "5 min",
+        "servings": "6 porzioni",
+        "difficulty": "Facile",
+        "total": "1 h 23 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 6 porzioni\n1 · cotechino precotto (500 g)\n250 g · lenticchie secche\n1 · cipolla (80 g), 1 carota (70 g), 1 costa di sedano (40 g)\n30 ml · olio extravergine d'oliva\n100 ml · passata di pomodoro\n800 ml · acqua calda\n2 · foglie di alloro\nq.b. · sale e pepe",
+      "items": [
+        {
+          "qty": "1",
+          "name": "cotechino precotto (500 g)",
+          "kw": [
+            "cotechino"
+          ]
+        },
+        {
+          "qty": "250 g",
+          "name": "lenticchie secche",
+          "kw": [
+            "lenticchie"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "cipolla (80 g), 1 carota (70 g), 1 costa di sedano (40 g)",
+          "kw": [
+            "sedano"
+          ]
+        },
+        {
+          "qty": "30 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "100 ml",
+          "name": "passata di pomodoro",
+          "kw": [
+            "passata"
+          ]
+        },
+        {
+          "qty": "800 ml",
+          "name": "acqua calda",
+          "kw": [
+            "acqua"
+          ]
+        },
+        {
+          "qty": "2",
+          "name": "foglie di alloro",
+          "kw": [
+            "alloro"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "salate"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Tritate cipolla, carota e sedano. (⏱ 10 min)\n2. Soffriggeteli in olio con l'alloro a fuoco dolce. (⏱ 8 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Tritate cipolla, carota e sedano."
+        },
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Soffriggeteli in olio con l'alloro a fuoco dolce."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Unite lenticchie, passata e acqua calda. Cuocete a fuoco dolce, coperchio socchiuso, e salate a fine cottura. (⏱ 40 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 40,
+          "time": "40 min",
+          "text": "Unite lenticchie, passata e acqua calda. Cuocete a fuoco dolce, coperchio socchiuso, e salate a fine cottura."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Cuocete il cotechino nella sua confezione, immerso in acqua calda, come indicato. Attenzione al vapore quando lo aprite. (⏱ 20 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 20,
+          "time": "20 min",
+          "text": "Cuocete il cotechino nella sua confezione, immerso in acqua calda, come indicato. Attenzione al vapore quando lo aprite."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Fate riposare il cotechino, affettatelo e servitelo sulle lenticchie. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Fate riposare il cotechino, affettatelo e servitelo sulle lenticchie."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nLasciate il cotechino nella confezione chiusa durante la cottura: resta intero e succoso.\nL'errore da evitare\nNon bucate il cotechino: perde il grasso e diventa asciutto. Aprite la confezione solo a fine cottura.\nConservazione\n3 giorni in frigorifero; scaldate coperti con un goccio d'acqua.",
+      "items": {
+        "tip": "Lasciate il cotechino nella confezione chiusa durante la cottura: resta intero e succoso.",
+        "error": "Non bucate il cotechino: perde il grasso e diventa asciutto. Aprite la confezione solo a fine cottura.",
+        "storage": "3 giorni in frigorifero; scaldate coperti con un goccio d'acqua."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "A Capodanno si mangiano le lenticchie e si spera nel nuovo anno 🍀\nLenticchie morbide in un sugo di soffritto e pomodoro, cotechino precotto e sempre succoso: la tradizione senza fatica.\nSalvala per il 31 🔖\nLe mangi a mezzanotte o a pranzo il primo dell'anno? Scrivilo nei commenti!",
+  "caption_tiktok": "Cotechino e lenticchie 🍀 la tradizione di Capodanno, senza fatica. Salvalo 🔖 A mezzanotte o il primo dell'anno?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#capodanno",
+    "#cotechino",
+    "#lenticchie",
+    "#cenonedicapodanno",
+    "#tradizione",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "sliced cotechino sausage on a bed of stewed green-brown lentils in a rustic ceramic plate, gentle steam, a bay leaf, wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

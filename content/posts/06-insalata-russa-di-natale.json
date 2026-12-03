@@ -1,0 +1,188 @@
+{
+  "number": 6,
+  "date": "2026-12-14",
+  "weekday": "lunedì",
+  "title": "Insalata russa di Natale",
+  "slug": "insalata-russa-di-natale",
+  "category": "antipasto",
+  "base": "patate",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 18,
+    "cook": 12,
+    "rest": 90,
+    "total": 120
+  },
+  "servings": 6,
+  "servings_label": "6 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "L'antipasto da preparare il giorno prima",
+      "title": "Insalata russa di Natale",
+      "badge": "⏱ 2 h · Facile",
+      "text": "L'antipasto da preparare il giorno prima\nInsalata russa di Natale\n⏱ 2 h · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 18 min\nCottura: 12 min\nRiposo: 1 h 30 min\nPorzioni: 6 porzioni\nDifficoltà: Facile\nTempo totale: 2 h",
+      "items": {
+        "prep": "18 min",
+        "cook": "12 min",
+        "rest": "1 h 30 min",
+        "servings": "6 porzioni",
+        "difficulty": "Facile",
+        "total": "2 h"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 6 porzioni\n400 g · patate a pasta gialla, sbucciate\n250 g · carote, sbucciate\n200 g · piselli surgelati\n50 g · cetriolini sott'aceto\n150 g · maionese pastorizzata\n10 ml · succo di limone\nq.b. · sale e pepe",
+      "items": [
+        {
+          "qty": "400 g",
+          "name": "patate a pasta gialla, sbucciate",
+          "kw": [
+            "patate"
+          ]
+        },
+        {
+          "qty": "250 g",
+          "name": "carote, sbucciate",
+          "kw": [
+            "carote"
+          ]
+        },
+        {
+          "qty": "200 g",
+          "name": "piselli surgelati",
+          "kw": [
+            "piselli"
+          ]
+        },
+        {
+          "qty": "50 g",
+          "name": "cetriolini sott'aceto",
+          "kw": [
+            "cetriolini"
+          ]
+        },
+        {
+          "qty": "150 g",
+          "name": "maionese pastorizzata",
+          "kw": [
+            "maionese"
+          ]
+        },
+        {
+          "qty": "10 ml",
+          "name": "succo di limone",
+          "kw": [
+            "limone"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepe"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Tagliate patate e carote a cubetti da 1 cm. (⏱ 10 min)\n2. Lessatele in acqua salata; unite i piselli negli ultimi 2 minuti. (⏱ 12 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Tagliate patate e carote a cubetti da 1 cm."
+        },
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 12,
+          "time": "12 min",
+          "text": "Lessatele in acqua salata; unite i piselli negli ultimi 2 minuti."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Scolate bene e lasciate raffreddare completamente, anche in frigo. (⏱ 30 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "rest",
+          "minutes": 30,
+          "time": "30 min",
+          "text": "Scolate bene e lasciate raffreddare completamente, anche in frigo."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Tagliate i cetriolini e mescolate tutto con maionese, limone, sale e pepe. (⏱ 8 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "prep",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Tagliate i cetriolini e mescolate tutto con maionese, limone, sale e pepe."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Coprite e lasciate in frigorifero almeno un'ora: i sapori si amalgamano. (⏱ 1 h)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 60,
+          "time": "1 h",
+          "text": "Coprite e lasciate in frigorifero almeno un'ora: i sapori si amalgamano."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nTagliate le verdure a cubetti uguali: cuociono insieme e l'insalata resta compatta.\nL'errore da evitare\nNon condite le verdure ancora tiepide: la maionese diventa liquida. Aspettate che siano fredde.\nConservazione\n2 giorni in frigorifero, in contenitore chiuso. Non si congela.",
+      "items": {
+        "tip": "Tagliate le verdure a cubetti uguali: cuociono insieme e l'insalata resta compatta.",
+        "error": "Non condite le verdure ancora tiepide: la maionese diventa liquida. Aspettate che siano fredde.",
+        "storage": "2 giorni in frigorifero, in contenitore chiuso. Non si congela."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il classico del cenone che si prepara con calma, il giorno prima 🥕\nPatate, carote, piselli e cetriolini: cubetti regolari, tanta maionese e il frigo fa il resto. Una cosa in meno da fare il 24.\nSalvala per il menu di Natale 🔖\nLa servi in coppa, a tartine o come tradizione, a forma di cupola? Scrivilo qui!",
+  "caption_tiktok": "Insalata russa 🥕 si prepara il giorno prima: una cosa in meno da fare a Natale! Salvala 🔖 In coppa o a cupola?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#insalatarussa",
+    "#antipastidinatale",
+    "#menudinatale",
+    "#cenonedinatale",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa"
+  ],
+  "cover_image_prompt": "Italian insalata russa served in a ceramic bowl, diced potatoes, carrots and green peas with mayonnaise, garnished with thin gherkin slices, on a rustic table with a linen napkin; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

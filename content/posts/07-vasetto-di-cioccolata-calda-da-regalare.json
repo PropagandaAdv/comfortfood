@@ -1,0 +1,185 @@
+{
+  "number": 7,
+  "date": "2026-12-16",
+  "weekday": "mercoledì",
+  "title": "Vasetto di cioccolata calda da regalare",
+  "slug": "vasetto-di-cioccolata-calda-da-regalare",
+  "category": "idea regalo",
+  "base": "cioccolato",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 15,
+    "cook": 0,
+    "rest": 0,
+    "total": 15
+  },
+  "servings": 6,
+  "servings_label": "1 vasetto (circa 6 tazze)",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il regalo goloso che scalda il cuore",
+      "title": "Vasetto di cioccolata calda da regalare",
+      "badge": "⏱ 15 min · Facile",
+      "text": "Il regalo goloso che scalda il cuore\nVasetto di cioccolata calda da regalare\n⏱ 15 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 15 min\nCottura: 0 min\nPorzioni: 1 vasetto (circa 6 tazze)\nDifficoltà: Facile\nTempo totale: 15 min",
+      "items": {
+        "prep": "15 min",
+        "cook": "0 min",
+        "rest": null,
+        "servings": "1 vasetto (circa 6 tazze)",
+        "difficulty": "Facile",
+        "total": "15 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 1 vasetto (circa 6 tazze)\n60 g · cacao amaro in polvere\n100 g · zucchero\n30 g · amido di mais\n3 g · cannella in polvere\n1 g · sale fino\n100 g · gocce di cioccolato fondente\n30 g · mini marshmallow\nVi serve un vasetto di vetro da 500 ml con chiusura ermetica, ben asciutto.",
+      "items": [
+        {
+          "qty": "60 g",
+          "name": "cacao amaro in polvere",
+          "kw": [
+            "cacao"
+          ]
+        },
+        {
+          "qty": "100 g",
+          "name": "zucchero",
+          "kw": [
+            "zucchero"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "amido di mais",
+          "kw": [
+            "amido"
+          ]
+        },
+        {
+          "qty": "3 g",
+          "name": "cannella in polvere",
+          "kw": [
+            "cannella"
+          ]
+        },
+        {
+          "qty": "1 g",
+          "name": "sale fino",
+          "kw": [
+            "sale"
+          ]
+        },
+        {
+          "qty": "100 g",
+          "name": "gocce di cioccolato fondente",
+          "kw": [
+            "gocce"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "mini marshmallow",
+          "kw": [
+            "marshmallow"
+          ]
+        }
+      ],
+      "note": "Vi serve un vasetto di vetro da 500 ml con chiusura ermetica, ben asciutto."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Mescolate in una ciotola cacao, zucchero, amido, cannella e sale. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Mescolate in una ciotola cacao, zucchero, amido, cannella e sale."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Versate nel vasetto a strati: il mix di cacao, le gocce di cioccolato e i marshmallow in cima. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Versate nel vasetto a strati: il mix di cacao, le gocce di cioccolato e i marshmallow in cima."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Chiudete bene il vasetto e legatelo con lo spago o con un nastro. (⏱ 3 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 3,
+          "time": "3 min",
+          "text": "Chiudete bene il vasetto e legatelo con lo spago o con un nastro."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Scrivete sul cartellino: 50 g di mix in 200 ml di latte, mescolando a fuoco dolce per 3 minuti. (⏱ 2 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "prep",
+          "minutes": 2,
+          "time": "2 min",
+          "text": "Scrivete sul cartellino: 50 g di mix in 200 ml di latte, mescolando a fuoco dolce per 3 minuti."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nMettete le gocce di cioccolato lungo il vetro: gli strati si vedono e il regalo è ancora più bello.\nL'errore da evitare\nNon usate un vasetto umido: l'umidità rovina il mix. Asciugatelo bene, anche il tappo.\nConservazione\nChiuso, in luogo fresco e asciutto: 2 mesi. Una volta preparata, la cioccolata si beve subito.",
+      "items": {
+        "tip": "Mettete le gocce di cioccolato lungo il vetro: gli strati si vedono e il regalo è ancora più bello.",
+        "error": "Non usate un vasetto umido: l'umidità rovina il mix. Asciugatelo bene, anche il tappo.",
+        "storage": "Chiuso, in luogo fresco e asciutto: 2 mesi. Una volta preparata, la cioccolata si beve subito."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Un regalo fatto in 15 minuti e che sa di casa: il vasetto di cioccolata calda 🍫\nBasta mescolare pochi ingredienti, versarli a strati e aggiungere un cartellino con le istruzioni. Perfetto per colleghi, vicini, maestre e nonni.\nSalvalo per l'ultimo minuto 🔖\nA chi lo regaleresti per primo? Taggalo qui sotto!",
+  "caption_tiktok": "Cioccolata calda in vasetto da regalare 🍫 15 minuti, pochi ingredienti, effetto wow. Salvala! 🔖 A chi la regali?",
+  "step_quantity_exceptions": [
+    "50 g",
+    "200 ml"
+  ],
+  "hashtags": [
+    "#ideeregalo",
+    "#regalifattiincasa",
+    "#regalidinatale",
+    "#cioccolatacalda",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "a glass jar layered with cocoa powder, dark chocolate chips and mini marshmallows, tied with twine and a kraft paper tag, next to a steaming mug of hot chocolate, on wood and linen; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

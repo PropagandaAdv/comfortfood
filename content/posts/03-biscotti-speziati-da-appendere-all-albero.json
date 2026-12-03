@@ -1,0 +1,243 @@
+{
+  "number": 3,
+  "date": "2026-12-08",
+  "weekday": "martedì",
+  "title": "Biscotti speziati da appendere all'albero",
+  "slug": "biscotti-speziati-da-appendere-all-albero",
+  "category": "dolce",
+  "base": "biscotti speziati",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 35,
+    "cook": 10,
+    "rest": 80,
+    "total": 125
+  },
+  "servings": 24,
+  "servings_label": "24 biscotti",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "I biscotti più belli da appendere all'albero",
+      "title": "Biscotti speziati da appendere all'albero",
+      "badge": "⏱ 2 h 05 min · Facile",
+      "text": "I biscotti più belli da appendere all'albero\nBiscotti speziati da appendere all'albero\n⏱ 2 h 05 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 35 min\nCottura: 10 min\nRiposo: 1 h 20 min\nPorzioni: 24 biscotti\nDifficoltà: Facile\nTempo totale: 2 h 05 min",
+      "items": {
+        "prep": "35 min",
+        "cook": "10 min",
+        "rest": "1 h 20 min",
+        "servings": "24 biscotti",
+        "difficulty": "Facile",
+        "total": "2 h 05 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 24 biscotti\n300 g · farina 00\n100 g · burro morbido\n100 g · zucchero di canna\n80 g · miele\n1 · uovo\n6 g · zenzero in polvere\n3 g · cannella in polvere\n1 g · chiodi di garofano in polvere\n4 g · bicarbonato\n150 g · zucchero a velo (glassa)\n20 ml · succo di limone (glassa)\n24 · nastrini sottili da 20 cm\nForno statico a 180 °C: accendetelo mentre l'impasto riposa.",
+      "items": [
+        {
+          "qty": "300 g",
+          "name": "farina 00",
+          "kw": [
+            "impastate",
+            "farina"
+          ]
+        },
+        {
+          "qty": "100 g",
+          "name": "burro morbido",
+          "kw": [
+            "burro"
+          ]
+        },
+        {
+          "qty": "100 g",
+          "name": "zucchero di canna",
+          "kw": [
+            "zucchero"
+          ]
+        },
+        {
+          "qty": "80 g",
+          "name": "miele",
+          "kw": [
+            "miele"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "uovo",
+          "kw": [
+            "uovo"
+          ]
+        },
+        {
+          "qty": "6 g",
+          "name": "zenzero in polvere",
+          "kw": [
+            "spezie",
+            "zenzero"
+          ]
+        },
+        {
+          "qty": "3 g",
+          "name": "cannella in polvere",
+          "kw": [
+            "spezie",
+            "cannella"
+          ]
+        },
+        {
+          "qty": "1 g",
+          "name": "chiodi di garofano in polvere",
+          "kw": [
+            "spezie",
+            "chiodi"
+          ]
+        },
+        {
+          "qty": "4 g",
+          "name": "bicarbonato",
+          "kw": [
+            "bicarbonato"
+          ]
+        },
+        {
+          "qty": "150 g",
+          "name": "zucchero a velo (glassa)",
+          "kw": [
+            "zucchero a velo"
+          ]
+        },
+        {
+          "qty": "20 ml",
+          "name": "succo di limone (glassa)",
+          "kw": [
+            "limone"
+          ]
+        },
+        {
+          "qty": "24",
+          "name": "nastrini sottili da 20 cm",
+          "kw": [
+            "nastr"
+          ]
+        }
+      ],
+      "note": "Forno statico a 180 °C: accendetelo mentre l'impasto riposa."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Impastate burro, zucchero, miele, uovo, farina, spezie e bicarbonato fino a un panetto liscio. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Impastate burro, zucchero, miele, uovo, farina, spezie e bicarbonato fino a un panetto liscio."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Riponete in frigo, in pellicola. Accendete il forno statico a 180 °C. (⏱ 30 min)\n3. Stendete a 5 mm, ritagliate e bucate in alto con una cannuccia. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "rest",
+          "minutes": 30,
+          "time": "30 min",
+          "text": "Riponete in frigo, in pellicola. Accendete il forno statico a 180 °C."
+        },
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Stendete a 5 mm, ritagliate e bucate in alto con una cannuccia."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Cuocete su carta forno in forno statico a 180 °C finché i bordi sono dorati. (⏱ 10 min)\n5. Raffreddateli completamente su una griglia. (⏱ 20 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Cuocete su carta forno in forno statico a 180 °C finché i bordi sono dorati."
+        },
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 20,
+          "time": "20 min",
+          "text": "Raffreddateli completamente su una griglia."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "6. Mescolate zucchero a velo e limone, decorate i biscotti e infilate il nastrino nel foro. (⏱ 10 min)\n7. Lasciate asciugare la glassa. (⏱ 30 min)",
+      "items": [
+        {
+          "n": 6,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Mescolate zucchero a velo e limone, decorate i biscotti e infilate il nastrino nel foro."
+        },
+        {
+          "n": 7,
+          "kind": "rest",
+          "minutes": 30,
+          "time": "30 min",
+          "text": "Lasciate asciugare la glassa."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nStendete sempre a 5 mm: biscotti dello stesso spessore cuociono insieme e restano croccanti.\nL'errore da evitare\nNon infornate l'impasto molle: se si ammorbidisce, rimettetelo 10 minuti in frigo. E non assaggiatelo crudo, c'è l'uovo.\nConservazione\n2 settimane in una scatola di latta, a glassa ben asciutta. Appesi all'albero durano per tutte le feste.",
+      "items": {
+        "tip": "Stendete sempre a 5 mm: biscotti dello stesso spessore cuociono insieme e restano croccanti.",
+        "error": "Non infornate l'impasto molle: se si ammorbidisce, rimettetelo 10 minuti in frigo. E non assaggiatelo crudo, c'è l'uovo.",
+        "storage": "2 settimane in una scatola di latta, a glassa ben asciutta. Appesi all'albero durano per tutte le feste."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "8 dicembre, si fa l'albero 🎄 e quest'anno lo vestiamo con i biscotti!\nSpeziati, profumati di zenzero e cannella, con una glassa al limone: si appendono, si regalano, si mangiano. Un pomeriggio in cucina da fare anche con i bambini.\nSalvali per l'Immacolata 🔖\nQuali formine userete: stelline, cuori o alberelli? Scrivilo qui sotto!",
+  "caption_tiktok": "Biscotti speziati da appendere all'albero 🎄 zenzero, cannella e glassa al limone. Un pomeriggio in cucina! Salvali 🔖 Stelline o cuori?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#biscottidinatale",
+    "#albero",
+    "#immacolata",
+    "#dolcinatalizi",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "star, tree and heart shaped spiced gingerbread-style cookies with thin white lemon glaze, tied with thin natural twine, some hanging from a pine branch and some resting on a wooden board, cinnamon sticks nearby; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

@@ -1,0 +1,225 @@
+{
+  "number": 5,
+  "date": "2026-12-12",
+  "weekday": "sabato",
+  "title": "Strudel di mele",
+  "slug": "strudel-di-mele",
+  "category": "dolce",
+  "base": "pasta sfoglia",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 28,
+    "cook": 38,
+    "rest": 20,
+    "total": 86
+  },
+  "servings": 6,
+  "servings_label": "6 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Profumo di mele e cannella in tutta casa",
+      "title": "Strudel di mele",
+      "badge": "⏱ 1 h 26 min · Facile",
+      "text": "Profumo di mele e cannella in tutta casa\nStrudel di mele\n⏱ 1 h 26 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 28 min\nCottura: 38 min\nRiposo: 20 min\nPorzioni: 6 porzioni\nDifficoltà: Facile\nTempo totale: 1 h 26 min",
+      "items": {
+        "prep": "28 min",
+        "cook": "38 min",
+        "rest": "20 min",
+        "servings": "6 porzioni",
+        "difficulty": "Facile",
+        "total": "1 h 26 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 6 porzioni\n1 · rotolo di pasta sfoglia rettangolare (230 g)\n500 g · mele (circa 3), renette o gialle\n40 g · uvetta\n30 g · pinoli\n50 g · zucchero di canna\n3 g · cannella in polvere\n20 ml · succo di limone\n30 g · pangrattato\n20 g · burro\n20 ml · latte (per spennellare)\n10 g · zucchero a velo\nForno statico a 200 °C: accendetelo quando iniziate a farcire.",
+      "items": [
+        {
+          "qty": "1",
+          "name": "rotolo di pasta sfoglia rettangolare (230 g)",
+          "kw": [
+            "sfoglia"
+          ]
+        },
+        {
+          "qty": "500 g",
+          "name": "mele (circa 3), renette o gialle",
+          "kw": [
+            "mele"
+          ]
+        },
+        {
+          "qty": "40 g",
+          "name": "uvetta",
+          "kw": [
+            "uvetta"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "pinoli",
+          "kw": [
+            "pinoli"
+          ]
+        },
+        {
+          "qty": "50 g",
+          "name": "zucchero di canna",
+          "kw": [
+            "zucchero"
+          ]
+        },
+        {
+          "qty": "3 g",
+          "name": "cannella in polvere",
+          "kw": [
+            "cannella"
+          ]
+        },
+        {
+          "qty": "20 ml",
+          "name": "succo di limone",
+          "kw": [
+            "limone"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "pangrattato",
+          "kw": [
+            "pangrattato"
+          ]
+        },
+        {
+          "qty": "20 g",
+          "name": "burro",
+          "kw": [
+            "burro"
+          ]
+        },
+        {
+          "qty": "20 ml",
+          "name": "latte (per spennellare)",
+          "kw": [
+            "latte"
+          ]
+        },
+        {
+          "qty": "10 g",
+          "name": "zucchero a velo",
+          "kw": [
+            "zucchero a velo"
+          ]
+        }
+      ],
+      "note": "Forno statico a 200 °C: accendetelo quando iniziate a farcire."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Sbucciate le mele e tagliatele a cubetti. Mescolatele con zucchero di canna, cannella, limone, uvetta e pinoli. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Sbucciate le mele e tagliatele a cubetti. Mescolatele con zucchero di canna, cannella, limone, uvetta e pinoli."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Tostate il pangrattato nel burro finché è dorato. (⏱ 3 min)\n3. Srotolate la sfoglia, cospargetela di pangrattato, distribuite le mele e chiudete i lati lunghi sul ripieno. (⏱ 8 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 3,
+          "time": "3 min",
+          "text": "Tostate il pangrattato nel burro finché è dorato."
+        },
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Srotolate la sfoglia, cospargetela di pangrattato, distribuite le mele e chiudete i lati lunghi sul ripieno."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Spennellate con il latte e fate 4 piccoli tagli sulla superficie. (⏱ 5 min)\n5. Cuocete in forno statico a 200 °C finché è ben dorato. (⏱ 35 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Spennellate con il latte e fate 4 piccoli tagli sulla superficie."
+        },
+        {
+          "n": 5,
+          "kind": "cook",
+          "minutes": 35,
+          "time": "35 min",
+          "text": "Cuocete in forno statico a 200 °C finché è ben dorato."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "6. Lasciate intiepidire, spolverate con lo zucchero a velo e tagliate a fette. (⏱ 20 min)",
+      "items": [
+        {
+          "n": 6,
+          "kind": "rest",
+          "minutes": 20,
+          "time": "20 min",
+          "text": "Lasciate intiepidire, spolverate con lo zucchero a velo e tagliate a fette."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nIl pangrattato tostato assorbe il succo delle mele: la sfoglia resta croccante anche sotto.\nL'errore da evitare\nNon usate mele troppo acquose: scolate il succo in eccesso, altrimenti la base resta cruda.\nConservazione\n2 giorni a temperatura ambiente, coperto. Scaldate 10 minuti in forno ventilato a 160 °C.",
+      "items": {
+        "tip": "Il pangrattato tostato assorbe il succo delle mele: la sfoglia resta croccante anche sotto.",
+        "error": "Non usate mele troppo acquose: scolate il succo in eccesso, altrimenti la base resta cruda.",
+        "storage": "2 giorni a temperatura ambiente, coperto. Scaldate 10 minuti in forno ventilato a 160 °C."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Sfoglia dorata, mele, uvetta, pinoli e tanta cannella: lo strudel è il profumo del Natale che entra in casa 🍎\nSi prepara in mezz'ora di lavoro con un rotolo di pasta sfoglia pronta, e sembra fatto da un pasticcere.\nSalvalo per il fine settimana 🔖\nLo mangi caldo con la panna o freddo il giorno dopo? Scrivilo nei commenti!",
+  "caption_tiktok": "Strudel di mele 🍎 sfoglia pronta, cannella e pinoli: mezz'ora di lavoro e la casa profuma di Natale. Salvalo! 🔖 Caldo o freddo?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#strudel",
+    "#dolcinatalizi",
+    "#ricettedinatale",
+    "#dolcifacili",
+    "#pastasfoglia",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "slices of apple strudel dusted with powdered sugar, flaky golden pastry with visible apple pieces, raisins and pine nuts, on a wooden board with a cream linen cloth; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

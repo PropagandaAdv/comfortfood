@@ -1,0 +1,209 @@
+{
+  "number": 1,
+  "date": "2026-12-04",
+  "weekday": "venerdì",
+  "title": "Crema di zucca e castagne",
+  "slug": "crema-di-zucca-e-castagne",
+  "category": "primo",
+  "base": "zucca",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 15,
+    "cook": 38,
+    "rest": 0,
+    "total": 53
+  },
+  "servings": 4,
+  "servings_label": "4 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "La coccola calda delle sere d'inverno",
+      "title": "Crema di zucca e castagne",
+      "badge": "⏱ 53 min · Facile",
+      "text": "La coccola calda delle sere d'inverno\nCrema di zucca e castagne\n⏱ 53 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 15 min\nCottura: 38 min\nPorzioni: 4 porzioni\nDifficoltà: Facile\nTempo totale: 53 min",
+      "items": {
+        "prep": "15 min",
+        "cook": "38 min",
+        "rest": null,
+        "servings": "4 porzioni",
+        "difficulty": "Facile",
+        "total": "53 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 4 porzioni\n800 g · polpa di zucca già pulita\n200 g · castagne lessate (sottovuoto)\n1 · cipolla (circa 100 g)\n600 ml · brodo vegetale caldo\n120 g · pane raffermo\n30 ml · olio extravergine d'oliva (per la crema)\n15 ml · olio extravergine d'oliva (per i crostini)\n1 · rametto di rosmarino\nq.b. · sale e pepe",
+      "items": [
+        {
+          "qty": "800 g",
+          "name": "polpa di zucca già pulita",
+          "kw": [
+            "zucca"
+          ]
+        },
+        {
+          "qty": "200 g",
+          "name": "castagne lessate (sottovuoto)",
+          "kw": [
+            "castagne"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "cipolla (circa 100 g)",
+          "kw": [
+            "cipolla"
+          ]
+        },
+        {
+          "qty": "600 ml",
+          "name": "brodo vegetale caldo",
+          "kw": [
+            "brodo"
+          ]
+        },
+        {
+          "qty": "120 g",
+          "name": "pane raffermo",
+          "kw": [
+            "pane"
+          ]
+        },
+        {
+          "qty": "30 ml",
+          "name": "olio extravergine d'oliva (per la crema)",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "15 ml",
+          "name": "olio extravergine d'oliva (per i crostini)",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "rametto di rosmarino",
+          "kw": [
+            "rosmarino"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepe"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Tagliate la zucca a cubetti da 2 cm e tritate la cipolla. (⏱ 10 min)\n2. Fate appassire la cipolla in 30 ml di olio, a fuoco dolce. (⏱ 8 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Tagliate la zucca a cubetti da 2 cm e tritate la cipolla."
+        },
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Fate appassire la cipolla in 30 ml di olio, a fuoco dolce."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Unite zucca, castagne, brodo caldo e sale. Coprite e cuocete a fuoco medio-basso finché la zucca è tenera. (⏱ 25 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 25,
+          "time": "25 min",
+          "text": "Unite zucca, castagne, brodo caldo e sale. Coprite e cuocete a fuoco medio-basso finché la zucca è tenera."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Frullate con il frullatore a immersione fino a una crema liscia. Attenzione: è bollente, tenete la lama sempre immersa. (⏱ 3 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "prep",
+          "minutes": 3,
+          "time": "3 min",
+          "text": "Frullate con il frullatore a immersione fino a una crema liscia. Attenzione: è bollente, tenete la lama sempre immersa."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Dorate in padella il pane a cubetti con 15 ml di olio e il rosmarino. (⏱ 5 min)\n6. Servite con i crostini e una macinata di pepe. (⏱ 2 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "cook",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Dorate in padella il pane a cubetti con 15 ml di olio e il rosmarino."
+        },
+        {
+          "n": 6,
+          "kind": "prep",
+          "minutes": 2,
+          "time": "2 min",
+          "text": "Servite con i crostini e una macinata di pepe."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nAggiungete i crostini solo nel piatto: restano croccanti fino all'ultimo cucchiaio.\nL'errore da evitare\nNon allungate con altro brodo mentre frullate: la crema deve restare densa e vellutata.\nConservazione\n3 giorni in frigorifero in contenitore chiuso; 2 mesi in freezer, senza crostini. Scaldate a fuoco dolce.",
+      "items": {
+        "tip": "Aggiungete i crostini solo nel piatto: restano croccanti fino all'ultimo cucchiaio.",
+        "error": "Non allungate con altro brodo mentre frullate: la crema deve restare densa e vellutata.",
+        "storage": "3 giorni in frigorifero in contenitore chiuso; 2 mesi in freezer, senza crostini. Scaldate a fuoco dolce."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Zucca e castagne: il profumo che scalda la casa appena inizia il freddo 🧡\nUna crema vellutata, pronta in meno di un'ora, con crostini croccanti al rosmarino. Ingredienti semplici, zero stress: perfetta per aprire la stagione delle feste.\nSalvala per la prossima serata fredda 🔖\nE tu, la preferisci con i crostini o con un filo d'olio a crudo? Scrivilo nei commenti!",
+  "caption_tiktok": "Zucca + castagne = coccola d'inverno 🧡 Crema vellutata con crostini al rosmarino, in meno di 1 ora. Salvala! 🔖 Tu con i crostini o no?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedinatale",
+    "#cremadizucca",
+    "#castagne",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "a rustic ceramic bowl of velvety orange pumpkin and chestnut soup topped with golden rosemary croutons, gentle steam rising, on a cream linen napkin on a wooden table, a few whole chestnuts and a small pumpkin wedge beside the bowl; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

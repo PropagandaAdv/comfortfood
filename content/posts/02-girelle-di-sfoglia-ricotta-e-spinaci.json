@@ -1,0 +1,210 @@
+{
+  "number": 2,
+  "date": "2026-12-06",
+  "weekday": "domenica",
+  "title": "Girelle di sfoglia ricotta e spinaci",
+  "slug": "girelle-di-sfoglia-ricotta-e-spinaci",
+  "category": "antipasto",
+  "base": "pasta sfoglia",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 15,
+    "cook": 28,
+    "rest": 10,
+    "total": 53
+  },
+  "servings": 5,
+  "servings_label": "5 porzioni (10 girelle)",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Un antipasto che sparisce in cinque minuti",
+      "title": "Girelle di sfoglia ricotta e spinaci",
+      "badge": "⏱ 53 min · Facile",
+      "text": "Un antipasto che sparisce in cinque minuti\nGirelle di sfoglia ricotta e spinaci\n⏱ 53 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 15 min\nCottura: 28 min\nRiposo: 10 min\nPorzioni: 5 porzioni (10 girelle)\nDifficoltà: Facile\nTempo totale: 53 min",
+      "items": {
+        "prep": "15 min",
+        "cook": "28 min",
+        "rest": "10 min",
+        "servings": "5 porzioni (10 girelle)",
+        "difficulty": "Facile",
+        "total": "53 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 5 porzioni (10 girelle)\n1 · rotolo di pasta sfoglia rettangolare (230 g)\n250 g · spinaci surgelati\n200 g · ricotta vaccina\n30 g · parmigiano grattugiato\n1 · uovo\n1 · spicchio d'aglio\n15 ml · olio extravergine d'oliva\n1 g · noce moscata\n20 ml · latte (per spennellare)\nq.b. · sale e pepe\nForno ventilato a 190 °C: si accende mentre gli spinaci si raffreddano.",
+      "items": [
+        {
+          "qty": "1",
+          "name": "rotolo di pasta sfoglia rettangolare (230 g)",
+          "kw": [
+            "sfoglia"
+          ]
+        },
+        {
+          "qty": "250 g",
+          "name": "spinaci surgelati",
+          "kw": [
+            "spinaci"
+          ]
+        },
+        {
+          "qty": "200 g",
+          "name": "ricotta vaccina",
+          "kw": [
+            "ricotta"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "parmigiano grattugiato",
+          "kw": [
+            "parmigiano"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "uovo",
+          "kw": [
+            "uovo"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "spicchio d'aglio",
+          "kw": [
+            "aglio"
+          ]
+        },
+        {
+          "qty": "15 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "1 g",
+          "name": "noce moscata",
+          "kw": [
+            "noce moscata"
+          ]
+        },
+        {
+          "qty": "20 ml",
+          "name": "latte (per spennellare)",
+          "kw": [
+            "latte"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepe"
+          ]
+        }
+      ],
+      "note": "Forno ventilato a 190 °C: si accende mentre gli spinaci si raffreddano."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Cuocete gli spinaci in padella con aglio e olio finché l'acqua evapora. (⏱ 8 min)\n2. Eliminate l'aglio, accendete il forno ventilato a 190 °C e fate raffreddare. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "cook",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Cuocete gli spinaci in padella con aglio e olio finché l'acqua evapora."
+        },
+        {
+          "n": 2,
+          "kind": "rest",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Eliminate l'aglio, accendete il forno ventilato a 190 °C e fate raffreddare."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Tritate gli spinaci e mescolateli con ricotta, parmigiano, uovo, noce moscata, sale e pepe. (⏱ 7 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 7,
+          "time": "7 min",
+          "text": "Tritate gli spinaci e mescolateli con ricotta, parmigiano, uovo, noce moscata, sale e pepe."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Srotolate la sfoglia con la sua carta, spalmate il ripieno lasciando 2 cm di bordo, arrotolate e tagliate fette da circa 2,5 cm. (⏱ 8 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "prep",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Srotolate la sfoglia con la sua carta, spalmate il ripieno lasciando 2 cm di bordo, arrotolate e tagliate fette da circa 2,5 cm."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Disponete le girelle su carta forno, spennellate con il latte e cuocete in forno ventilato a 190 °C finché sono dorate. (⏱ 20 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "cook",
+          "minutes": 20,
+          "time": "20 min",
+          "text": "Disponete le girelle su carta forno, spennellate con il latte e cuocete in forno ventilato a 190 °C finché sono dorate."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nSe la sfoglia si ammorbidisce, mettete il rotolo 10 minuti in freezer prima di tagliarlo: le fette vengono nette.\nL'errore da evitare\nNon farcite fino al bordo e non lasciate acqua negli spinaci: il ripieno esce e la sfoglia resta molle.\nConservazione\nAl meglio il giorno stesso; 2 giorni in frigorifero. Scaldate 8 minuti in forno ventilato a 160 °C.",
+      "items": {
+        "tip": "Se la sfoglia si ammorbidisce, mettete il rotolo 10 minuti in freezer prima di tagliarlo: le fette vengono nette.",
+        "error": "Non farcite fino al bordo e non lasciate acqua negli spinaci: il ripieno esce e la sfoglia resta molle.",
+        "storage": "Al meglio il giorno stesso; 2 giorni in frigorifero. Scaldate 8 minuti in forno ventilato a 160 °C."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "L'antipasto che mette tutti d'accordo: girelle di sfoglia croccanti con un cuore cremoso di ricotta e spinaci 🌀\nSi preparano con pochi ingredienti, si mangiano con le mani e sono perfette per l'aperitivo in famiglia.\nSalva la ricetta per le prossime feste 🔖\nTu le faresti con gli spinaci o con un altro ripieno? Dimmelo nei commenti!",
+  "caption_tiktok": "Girelle di sfoglia ricotta e spinaci 🌀 pochi ingredienti, 10 pezzi, sparite in 5 minuti. Salvale! 🔖 Con che ripieno le faresti tu?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#antipasti",
+    "#antipastidinatale",
+    "#pastasfoglia",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "golden puff pastry pinwheels with a ricotta and spinach filling, spiral cross-section visible, freshly baked on baking paper on a wooden board, a few fresh spinach leaves scattered nearby; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

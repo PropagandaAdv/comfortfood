@@ -1,0 +1,191 @@
+{
+  "number": 13,
+  "date": "2026-12-25",
+  "weekday": "venerdì",
+  "title": "Arrosto di maiale al latte",
+  "slug": "arrosto-di-maiale-al-latte",
+  "category": "secondo",
+  "base": "maiale",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 10,
+    "cook": 87,
+    "rest": 10,
+    "total": 107
+  },
+  "servings": 6,
+  "servings_label": "6 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "L'arrosto più tenero che puoi fare",
+      "title": "Arrosto di maiale al latte",
+      "badge": "⏱ 1 h 47 min · Facile",
+      "text": "L'arrosto più tenero che puoi fare\nArrosto di maiale al latte\n⏱ 1 h 47 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 10 min\nCottura: 1 h 27 min\nRiposo: 10 min\nPorzioni: 6 porzioni\nDifficoltà: Facile\nTempo totale: 1 h 47 min",
+      "items": {
+        "prep": "10 min",
+        "cook": "1 h 27 min",
+        "rest": "10 min",
+        "servings": "6 porzioni",
+        "difficulty": "Facile",
+        "total": "1 h 47 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 6 porzioni\n1 kg · lonza di maiale in un unico pezzo\n800 ml · latte intero\n40 g · burro\n20 ml · olio extravergine d'oliva\n2 · spicchi d'aglio\n2 · rametti di rosmarino\n4 · foglie di salvia\nq.b. · sale e pepe",
+      "items": [
+        {
+          "qty": "1 kg",
+          "name": "lonza di maiale in un unico pezzo",
+          "kw": [
+            "lonza"
+          ]
+        },
+        {
+          "qty": "800 ml",
+          "name": "latte intero",
+          "kw": [
+            "latte"
+          ]
+        },
+        {
+          "qty": "40 g",
+          "name": "burro",
+          "kw": [
+            "burro"
+          ]
+        },
+        {
+          "qty": "20 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "2",
+          "name": "spicchi d'aglio",
+          "kw": [
+            "aglio"
+          ]
+        },
+        {
+          "qty": "2",
+          "name": "rametti di rosmarino",
+          "kw": [
+            "erbe",
+            "rosmarino"
+          ]
+        },
+        {
+          "qty": "4",
+          "name": "foglie di salvia",
+          "kw": [
+            "erbe",
+            "salvia"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepatela"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Legate la lonza con lo spago da cucina, salatela e pepatela. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Legate la lonza con lo spago da cucina, salatela e pepatela."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Rosolate la lonza in burro e olio su tutti i lati. Attenzione: il grasso caldo schizza, usate un coperchio. (⏱ 12 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 12,
+          "time": "12 min",
+          "text": "Rosolate la lonza in burro e olio su tutti i lati. Attenzione: il grasso caldo schizza, usate un coperchio."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Unite aglio, erbe e latte caldo. Coprite a metà e cuocete a fuoco molto dolce, girando ogni 20 minuti. (⏱ 1 h 15 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 75,
+          "time": "1 h 15 min",
+          "text": "Unite aglio, erbe e latte caldo. Coprite a metà e cuocete a fuoco molto dolce, girando ogni 20 minuti."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Togliete lo spago, lasciate riposare, affettate e coprite con il sugo cremoso. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "rest",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Togliete lo spago, lasciate riposare, affettate e coprite con il sugo cremoso."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nGirate l'arrosto ogni 20 minuti: il latte si riduce in un sugo cremoso e la carne non si secca.\nL'errore da evitare\nNon alzate la fiamma: il latte brucia e il sugo diventa amaro. Se si asciuga, aggiungete un mestolo d'acqua calda.\nConservazione\n3 giorni in frigorifero nel suo sugo; scaldate a fuoco dolce con un mestolo d'acqua.",
+      "items": {
+        "tip": "Girate l'arrosto ogni 20 minuti: il latte si riduce in un sugo cremoso e la carne non si secca.",
+        "error": "Non alzate la fiamma: il latte brucia e il sugo diventa amaro. Se si asciuga, aggiungete un mestolo d'acqua calda.",
+        "storage": "3 giorni in frigorifero nel suo sugo; scaldate a fuoco dolce con un mestolo d'acqua."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Buon Natale da comfortfood 🎄\nL'arrosto di maiale al latte è il piatto che profuma tutta la casa: carne tenerissima, sugo cremoso e nessuna fretta. Una pentola, quattro ingredienti e tanta pazienza.\nSalvalo per il pranzo di oggi 🔖\nQual è il piatto che non può mancare sulla tua tavola di Natale? Scrivilo nei commenti!",
+  "caption_tiktok": "Buon Natale! 🎄 Arrosto di maiale al latte: tenerissimo, sugo cremoso, una sola pentola. Salvalo 🔖 Il piatto che non manca mai a casa tua?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#natale",
+    "#buonnatale",
+    "#arrostodimaiale",
+    "#pranzodinatale",
+    "#secondipiatti",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "sliced roast pork loin cooked in milk with a creamy golden-brown sauce, sage and rosemary sprigs, on a rustic ceramic platter on a wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

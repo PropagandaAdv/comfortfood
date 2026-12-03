@@ -1,0 +1,202 @@
+{
+  "number": 12,
+  "date": "2026-12-24",
+  "weekday": "giovedì",
+  "title": "Spaghetti alle vongole",
+  "slug": "spaghetti-alle-vongole",
+  "category": "primo",
+  "base": "pasta secca",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 5,
+    "cook": 15,
+    "rest": 60,
+    "total": 80
+  },
+  "servings": 4,
+  "servings_label": "4 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Spaghetti alle vongole, il primo della Vigilia",
+      "title": "Spaghetti alle vongole",
+      "badge": "⏱ 1 h 20 min · Facile",
+      "text": "Spaghetti alle vongole, il primo della Vigilia\nSpaghetti alle vongole\n⏱ 1 h 20 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 5 min\nCottura: 15 min\nRiposo: 1 h\nPorzioni: 4 porzioni\nDifficoltà: Facile\nTempo totale: 1 h 20 min",
+      "items": {
+        "prep": "5 min",
+        "cook": "15 min",
+        "rest": "1 h",
+        "servings": "4 porzioni",
+        "difficulty": "Facile",
+        "total": "1 h 20 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 4 porzioni\n400 g · spaghetti\n1 kg · vongole veraci\n50 g · sale grosso (per lo spurgo, in 1 litro d'acqua)\n3 · spicchi d'aglio\n60 ml · olio extravergine d'oliva\n80 ml · vino bianco secco\n10 g · prezzemolo\n1 · peperoncino piccolo\nq.b. · sale e pepe",
+      "items": [
+        {
+          "qty": "400 g",
+          "name": "spaghetti",
+          "kw": [
+            "spaghetti"
+          ]
+        },
+        {
+          "qty": "1 kg",
+          "name": "vongole veraci",
+          "kw": [
+            "vongole"
+          ]
+        },
+        {
+          "qty": "50 g",
+          "name": "sale grosso (per lo spurgo, in 1 litro d'acqua)",
+          "kw": [
+            "sale grosso"
+          ]
+        },
+        {
+          "qty": "3",
+          "name": "spicchi d'aglio",
+          "kw": [
+            "aglio"
+          ]
+        },
+        {
+          "qty": "60 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "80 ml",
+          "name": "vino bianco secco",
+          "kw": [
+            "vino"
+          ]
+        },
+        {
+          "qty": "10 g",
+          "name": "prezzemolo",
+          "kw": [
+            "prezzemolo"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "peperoncino piccolo",
+          "kw": [
+            "peperoncino"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "sale"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Schiacciate l'aglio e tritate il prezzemolo. (⏱ 5 min)\n2. Lasciate le vongole 1 ora in acqua con il sale grosso, poi sciacquatele. (⏱ 1 h)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Schiacciate l'aglio e tritate il prezzemolo."
+        },
+        {
+          "n": 2,
+          "kind": "rest",
+          "minutes": 60,
+          "time": "1 h",
+          "text": "Lasciate le vongole 1 ora in acqua con il sale grosso, poi sciacquatele."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Scaldate olio, aglio e peperoncino. Unite vongole e vino, coprite: sono pronte quando si aprono. Scartate quelle chiuse. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Scaldate olio, aglio e peperoncino. Unite vongole e vino, coprite: sono pronte quando si aprono. Scartate quelle chiuse."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Cuocete gli spaghetti in abbondante acqua salata, scolateli al dente e tenete un mestolo d'acqua. (⏱ 8 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Cuocete gli spaghetti in abbondante acqua salata, scolateli al dente e tenete un mestolo d'acqua."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Saltate gli spaghetti con le vongole e un po' d'acqua di cottura. Spolverate di prezzemolo e servite subito. (⏱ 2 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "cook",
+          "minutes": 2,
+          "time": "2 min",
+          "text": "Saltate gli spaghetti con le vongole e un po' d'acqua di cottura. Spolverate di prezzemolo e servite subito."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nTenete da parte un mestolo d'acqua di cottura: lega il sugo e rende gli spaghetti cremosi.\nL'errore da evitare\nNon mangiate le vongole che restano chiuse dopo la cottura: vanno scartate.\nConservazione\nMeglio subito. Avanzi 1 giorno in frigo in contenitore chiuso, da riscaldare bene.",
+      "items": {
+        "tip": "Tenete da parte un mestolo d'acqua di cottura: lega il sugo e rende gli spaghetti cremosi.",
+        "error": "Non mangiate le vongole che restano chiuse dopo la cottura: vanno scartate.",
+        "storage": "Meglio subito. Avanzi 1 giorno in frigo in contenitore chiuso, da riscaldare bene."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il primo della Vigilia che non delude mai 🍝\nVongole spurgate, aglio, vino bianco e prezzemolo: pochi gesti, tanto profumo di mare. La ricetta è facile, serve solo un po' di tempo per lo spurgo.\nSalvala per stasera 🔖\nCon il peperoncino o senza? Rispondi qui sotto, vogliamo sapere come lo fai tu!",
+  "caption_tiktok": "Spaghetti alle vongole 🍝 il primo della Vigilia: facili, profumati, sempre un successo. Salvali! 🔖 Con peperoncino o senza?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#vigilia",
+    "#menudipesce",
+    "#spaghettiallevongole",
+    "#primipiatti",
+    "#cenonedinatale",
+    "#cucinaitaliana",
+    "#ricettefacili"
+  ],
+  "cover_image_prompt": "spaghetti alle vongole in a deep ceramic plate with open clams in their shells, fresh parsley and a sheen of olive oil, on a rustic wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

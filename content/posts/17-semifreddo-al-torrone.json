@@ -1,0 +1,169 @@
+{
+  "number": 17,
+  "date": "2026-12-31",
+  "weekday": "giovedì",
+  "title": "Semifreddo al torrone",
+  "slug": "semifreddo-al-torrone",
+  "category": "dolce",
+  "base": "semifreddo",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 25,
+    "cook": 0,
+    "rest": 370,
+    "total": 395
+  },
+  "servings": 8,
+  "servings_label": "8 fette (stampo da plumcake)",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il dolce di Capodanno che non si cuoce",
+      "title": "Semifreddo al torrone",
+      "badge": "⏱ 6 h 35 min · Facile",
+      "text": "Il dolce di Capodanno che non si cuoce\nSemifreddo al torrone\n⏱ 6 h 35 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 25 min\nCottura: 0 min\nRiposo: 6 h 10 min\nPorzioni: 8 fette (stampo da plumcake)\nDifficoltà: Facile\nTempo totale: 6 h 35 min",
+      "items": {
+        "prep": "25 min",
+        "cook": "0 min",
+        "rest": "6 h 10 min",
+        "servings": "8 fette (stampo da plumcake)",
+        "difficulty": "Facile",
+        "total": "6 h 35 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 8 fette (stampo da plumcake)\n400 ml · panna fresca da montare\n150 g · mascarpone\n60 g · zucchero a velo\n200 g · torrone friabile alle mandorle\nStampo da plumcake da 25 cm foderato con pellicola.",
+      "items": [
+        {
+          "qty": "400 ml",
+          "name": "panna fresca da montare",
+          "kw": [
+            "panna"
+          ]
+        },
+        {
+          "qty": "150 g",
+          "name": "mascarpone",
+          "kw": [
+            "mascarpone"
+          ]
+        },
+        {
+          "qty": "60 g",
+          "name": "zucchero a velo",
+          "kw": [
+            "zucchero a velo"
+          ]
+        },
+        {
+          "qty": "200 g",
+          "name": "torrone friabile alle mandorle",
+          "kw": [
+            "torrone"
+          ]
+        }
+      ],
+      "note": "Stampo da plumcake da 25 cm foderato con pellicola."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Tritate il torrone grossolanamente, in pezzi da 3-5 mm. (⏱ 10 min)\n2. Montate la panna ben fredda con lo zucchero a velo, poi incorporate il mascarpone. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Tritate il torrone grossolanamente, in pezzi da 3-5 mm."
+        },
+        {
+          "n": 2,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Montate la panna ben fredda con lo zucchero a velo, poi incorporate il mascarpone."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Unite il torrone, versate nello stampo foderato e livellate. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Unite il torrone, versate nello stampo foderato e livellate."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Coprite con pellicola e lasciate in freezer. (⏱ 6 h)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "rest",
+          "minutes": 360,
+          "time": "6 h",
+          "text": "Coprite con pellicola e lasciate in freezer."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Capovolgete sul piatto, togliete la pellicola e lasciate a temperatura ambiente. Affettate. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Capovolgete sul piatto, togliete la pellicola e lasciate a temperatura ambiente. Affettate."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nMettete in frigo anche la ciotola: la panna fredda monta meglio e resta soda.\nL'errore da evitare\nNon tritate il torrone troppo fine: perde la croccantezza. Meglio pezzetti da 3-5 mm.\nConservazione\n1 mese in freezer, coperto con pellicola. Sformatelo 10 minuti prima di servire.",
+      "items": {
+        "tip": "Mettete in frigo anche la ciotola: la panna fredda monta meglio e resta soda.",
+        "error": "Non tritate il torrone troppo fine: perde la croccantezza. Meglio pezzetti da 3-5 mm.",
+        "storage": "1 mese in freezer, coperto con pellicola. Sformatelo 10 minuti prima di servire."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il dolce di Capodanno che non richiede il forno e si fa con largo anticipo 🥂\nPanna, mascarpone e torrone croccante: un semifreddo fresco e goloso che si prepara il giorno prima e aspetta in freezer.\nSalvalo per il cenone 🔖\nIl torrone preferito in casa tua: duro, morbido o ricoperto di cioccolato? Scrivilo nei commenti!",
+  "caption_tiktok": "Semifreddo al torrone 🥂 niente forno, si fa in anticipo e aspetta in freezer. Salvalo 🔖 Torrone duro o morbido?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#capodanno",
+    "#semifreddo",
+    "#torrone",
+    "#dolcidicapodanno",
+    "#dessert",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa"
+  ],
+  "cover_image_prompt": "a slice of torrone (nougat) semifreddo showing creamy texture with crushed nougat pieces and almonds, on a deep green plate on a wooden table with a linen napkin; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

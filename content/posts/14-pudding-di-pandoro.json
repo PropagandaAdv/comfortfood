@@ -1,0 +1,183 @@
+{
+  "number": 14,
+  "date": "2026-12-26",
+  "weekday": "sabato",
+  "title": "Pudding di pandoro",
+  "slug": "pudding-di-pandoro",
+  "category": "riciclo avanzi",
+  "base": "pandoro",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 15,
+    "cook": 40,
+    "rest": 30,
+    "total": 85
+  },
+  "servings": 6,
+  "servings_label": "6 porzioni (pirofila 20×25 cm)",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il pandoro avanzato diventa un dolce nuovo",
+      "title": "Pudding di pandoro",
+      "badge": "⏱ 1 h 25 min · Facile",
+      "text": "Il pandoro avanzato diventa un dolce nuovo\nPudding di pandoro\n⏱ 1 h 25 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 15 min\nCottura: 40 min\nRiposo: 30 min\nPorzioni: 6 porzioni (pirofila 20×25 cm)\nDifficoltà: Facile\nTempo totale: 1 h 25 min",
+      "items": {
+        "prep": "15 min",
+        "cook": "40 min",
+        "rest": "30 min",
+        "servings": "6 porzioni (pirofila 20×25 cm)",
+        "difficulty": "Facile",
+        "total": "1 h 25 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 6 porzioni (pirofila 20×25 cm)\n300 g · pandoro avanzato\n400 ml · latte intero\n3 · uova\n60 g · zucchero\n60 g · gocce di cioccolato fondente\n10 g · burro (per la pirofila)\nForno statico a 170 °C: accendetelo prima di far riposare il pandoro nel latte.",
+      "items": [
+        {
+          "qty": "300 g",
+          "name": "pandoro avanzato",
+          "kw": [
+            "pandoro"
+          ]
+        },
+        {
+          "qty": "400 ml",
+          "name": "latte intero",
+          "kw": [
+            "latte"
+          ]
+        },
+        {
+          "qty": "3",
+          "name": "uova",
+          "kw": [
+            "uova"
+          ]
+        },
+        {
+          "qty": "60 g",
+          "name": "zucchero",
+          "kw": [
+            "zucchero"
+          ]
+        },
+        {
+          "qty": "60 g",
+          "name": "gocce di cioccolato fondente",
+          "kw": [
+            "gocce"
+          ]
+        },
+        {
+          "qty": "10 g",
+          "name": "burro (per la pirofila)",
+          "kw": [
+            "imburrata"
+          ]
+        }
+      ],
+      "note": "Forno statico a 170 °C: accendetelo prima di far riposare il pandoro nel latte."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Spezzettate il pandoro in una pirofila imburrata e cospargetelo con le gocce di cioccolato. (⏱ 8 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Spezzettate il pandoro in una pirofila imburrata e cospargetelo con le gocce di cioccolato."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Sbattete uova, zucchero e latte, versate sul pandoro e premete. (⏱ 7 min)\n3. Lasciate assorbire il liquido. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "prep",
+          "minutes": 7,
+          "time": "7 min",
+          "text": "Sbattete uova, zucchero e latte, versate sul pandoro e premete."
+        },
+        {
+          "n": 3,
+          "kind": "rest",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Lasciate assorbire il liquido."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Cuocete in forno statico a 170 °C finché è gonfio e dorato. (⏱ 40 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 40,
+          "time": "40 min",
+          "text": "Cuocete in forno statico a 170 °C finché è gonfio e dorato."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Fate intiepidire e servite a cucchiaiate, con un po' di panna o da solo. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Fate intiepidire e servite a cucchiaiate, con un po' di panna o da solo."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nPremete il pandoro nel latte: deve inzupparsi bene, altrimenti restano zone asciutte.\nL'errore da evitare\nNon superate i 170 °C: l'uovo si indurisce e il dolce si asciuga.\nConservazione\n3 giorni in frigorifero, coperto. Scaldate una porzione 30 secondi al microonde.",
+      "items": {
+        "tip": "Premete il pandoro nel latte: deve inzupparsi bene, altrimenti restano zone asciutte.",
+        "error": "Non superate i 170 °C: l'uovo si indurisce e il dolce si asciuga.",
+        "storage": "3 giorni in frigorifero, coperto. Scaldate una porzione 30 secondi al microonde."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il pandoro è avanzato? Ottimo, abbiamo la scusa per un dolce nuovo 🎄\nIl pudding di pandoro è cremoso dentro, dorato fuori e con le gocce di cioccolato che si sciolgono. Pochi ingredienti e zero sprechi.\nSalvalo per Santo Stefano 🔖\nIn casa tua il pandoro avanza davvero o finisce subito? Scrivilo nei commenti!",
+  "caption_tiktok": "Pandoro avanzato? Pudding! 🎄 Cremoso dentro, dorato fuori, zero sprechi. Salvalo 🔖 Da voi il pandoro avanza?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#riciclo",
+    "#avanzi",
+    "#pandoro",
+    "#dolcinatalizi",
+    "#santostefano",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa"
+  ],
+  "cover_image_prompt": "a baked pandoro bread pudding in a ceramic dish, golden top, one portion scooped out showing the creamy interior with melted dark chocolate chips, on a wooden table with a linen cloth; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

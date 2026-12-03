@@ -1,0 +1,189 @@
+{
+  "number": 10,
+  "date": "2026-12-22",
+  "weekday": "martedì",
+  "title": "Gamberoni gratinati al forno",
+  "slug": "gamberoni-gratinati-al-forno",
+  "category": "antipasto",
+  "base": "crostacei",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 27,
+    "cook": 12,
+    "rest": 0,
+    "total": 39
+  },
+  "servings": 4,
+  "servings_label": "4 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Un antipasto di Vigilia facile e scenografico",
+      "title": "Gamberoni gratinati al forno",
+      "badge": "⏱ 39 min · Facile",
+      "text": "Un antipasto di Vigilia facile e scenografico\nGamberoni gratinati al forno\n⏱ 39 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 27 min\nCottura: 12 min\nPorzioni: 4 porzioni\nDifficoltà: Facile\nTempo totale: 39 min",
+      "items": {
+        "prep": "27 min",
+        "cook": "12 min",
+        "rest": null,
+        "servings": "4 porzioni",
+        "difficulty": "Facile",
+        "total": "39 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 4 porzioni\n12 · gamberoni con il guscio (circa 600 g)\n60 g · pangrattato\n10 g · prezzemolo tritato\n2 · spicchi d'aglio\n1 · limone non trattato (scorza e spicchi)\n40 ml · olio extravergine d'oliva\nq.b. · sale e pepe\nForno ventilato a 200 °C: accendetelo mentre pulite i gamberoni.",
+      "items": [
+        {
+          "qty": "12",
+          "name": "gamberoni con il guscio (circa 600 g)",
+          "kw": [
+            "gamberoni"
+          ]
+        },
+        {
+          "qty": "60 g",
+          "name": "pangrattato",
+          "kw": [
+            "pangrattato"
+          ]
+        },
+        {
+          "qty": "10 g",
+          "name": "prezzemolo tritato",
+          "kw": [
+            "prezzemolo"
+          ]
+        },
+        {
+          "qty": "2",
+          "name": "spicchi d'aglio",
+          "kw": [
+            "aglio"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "limone non trattato (scorza e spicchi)",
+          "kw": [
+            "limone"
+          ]
+        },
+        {
+          "qty": "40 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepe"
+          ]
+        }
+      ],
+      "note": "Forno ventilato a 200 °C: accendetelo mentre pulite i gamberoni."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Incidete i gamberoni lungo il dorso, togliete il filo scuro e metteteli su una teglia con carta forno. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Incidete i gamberoni lungo il dorso, togliete il filo scuro e metteteli su una teglia con carta forno."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Mescolate pangrattato, prezzemolo, aglio tritato, scorza di limone, olio, sale e pepe. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Mescolate pangrattato, prezzemolo, aglio tritato, scorza di limone, olio, sale e pepe."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Coprite ogni gamberone con il composto, premendo bene. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Coprite ogni gamberone con il composto, premendo bene."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Cuocete in forno ventilato a 200 °C finché il gratin è dorato. Attenzione: la teglia è molto calda. (⏱ 12 min)\n5. Servite subito con spicchi di limone. (⏱ 2 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 12,
+          "time": "12 min",
+          "text": "Cuocete in forno ventilato a 200 °C finché il gratin è dorato. Attenzione: la teglia è molto calda."
+        },
+        {
+          "n": 5,
+          "kind": "prep",
+          "minutes": 2,
+          "time": "2 min",
+          "text": "Servite subito con spicchi di limone."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nSe usate gamberoni surgelati, scongelateli in frigorifero la notte prima e asciugateli bene.\nL'errore da evitare\nNon cuocete oltre il tempo indicato: i gamberi diventano gommosi.\nConservazione\nMeglio subito. Avanzi 1 giorno in frigo: scaldateli pochi minuti in padella.",
+      "items": {
+        "tip": "Se usate gamberoni surgelati, scongelateli in frigorifero la notte prima e asciugateli bene.",
+        "error": "Non cuocete oltre il tempo indicato: i gamberi diventano gommosi.",
+        "storage": "Meglio subito. Avanzi 1 giorno in frigo: scaldateli pochi minuti in padella."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il menu della Vigilia può essere semplice e fare un figurone 🦐\nGamberoni gratinati con pangrattato, prezzemolo e limone: 40 minuti, un solo ripieno da mescolare e un forno che lavora per te.\nSalvali per il cenone 🔖\nAntipasto di pesce: per te è obbligatorio la sera del 24? Raccontaci la tua tradizione!",
+  "caption_tiktok": "Gamberoni gratinati 🦐 antipasto di Vigilia facile e scenografico, 40 minuti. Salvali! 🔖 Il pesce a Natale è un must per te?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#vigilia",
+    "#menudipesce",
+    "#antipastidipesce",
+    "#gamberoni",
+    "#cenonedinatale",
+    "#ricettefacili",
+    "#cucinaitaliana"
+  ],
+  "cover_image_prompt": "baked gratinated king prawns topped with golden herb breadcrumbs, lemon wedges beside them, on a rustic ceramic plate on a wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

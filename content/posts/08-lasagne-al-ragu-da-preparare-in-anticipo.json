@@ -1,0 +1,238 @@
+{
+  "number": 8,
+  "date": "2026-12-18",
+  "weekday": "venerdì",
+  "title": "Lasagne al ragù da preparare in anticipo",
+  "slug": "lasagne-al-ragu-da-preparare-in-anticipo",
+  "category": "primo",
+  "base": "pasta all'uovo",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 25,
+    "cook": 107,
+    "rest": 15,
+    "total": 147
+  },
+  "servings": 8,
+  "servings_label": "8 porzioni (teglia 20×30 cm)",
+  "difficulty": "Media",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Prepara le lasagne oggi, infornale a Natale",
+      "title": "Lasagne al ragù da preparare in anticipo",
+      "badge": "⏱ 2 h 27 min · Media",
+      "text": "Prepara le lasagne oggi, infornale a Natale\nLasagne al ragù da preparare in anticipo\n⏱ 2 h 27 min · Media"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 25 min\nCottura: 1 h 47 min\nRiposo: 15 min\nPorzioni: 8 porzioni (teglia 20×30 cm)\nDifficoltà: Media\nTempo totale: 2 h 27 min",
+      "items": {
+        "prep": "25 min",
+        "cook": "1 h 47 min",
+        "rest": "15 min",
+        "servings": "8 porzioni (teglia 20×30 cm)",
+        "difficulty": "Media",
+        "total": "2 h 27 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 8 porzioni (teglia 20×30 cm)\n250 g · sfoglie di lasagna all'uovo secche\n400 g · macinato misto di manzo e maiale\n500 ml · passata di pomodoro\n1 · cipolla (100 g), 1 carota (80 g), 1 costa di sedano (50 g)\n40 ml · olio extravergine d'oliva\n100 ml · vino rosso secco\n750 ml · latte intero (besciamella)\n60 g · burro\n60 g · farina 00\n1 g · noce moscata\n80 g · parmigiano grattugiato\nq.b. · sale e pepe\nForno statico a 180 °C: si accende durante la cottura del ragù.",
+      "items": [
+        {
+          "qty": "250 g",
+          "name": "sfoglie di lasagna all'uovo secche",
+          "kw": [
+            "sfoglie"
+          ]
+        },
+        {
+          "qty": "400 g",
+          "name": "macinato misto di manzo e maiale",
+          "kw": [
+            "carne"
+          ]
+        },
+        {
+          "qty": "500 ml",
+          "name": "passata di pomodoro",
+          "kw": [
+            "passata"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "cipolla (100 g), 1 carota (80 g), 1 costa di sedano (50 g)",
+          "kw": [
+            "sedano"
+          ]
+        },
+        {
+          "qty": "40 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "soffriggete"
+          ]
+        },
+        {
+          "qty": "100 ml",
+          "name": "vino rosso secco",
+          "kw": [
+            "vino"
+          ]
+        },
+        {
+          "qty": "750 ml",
+          "name": "latte intero (besciamella)",
+          "kw": [
+            "latte"
+          ]
+        },
+        {
+          "qty": "60 g",
+          "name": "burro",
+          "kw": [
+            "burro"
+          ]
+        },
+        {
+          "qty": "60 g",
+          "name": "farina 00",
+          "kw": [
+            "farina"
+          ]
+        },
+        {
+          "qty": "1 g",
+          "name": "noce moscata",
+          "kw": [
+            "noce moscata"
+          ]
+        },
+        {
+          "qty": "80 g",
+          "name": "parmigiano grattugiato",
+          "kw": [
+            "parmigiano"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepe"
+          ]
+        }
+      ],
+      "note": "Forno statico a 180 °C: si accende durante la cottura del ragù."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Tritate cipolla, carota e sedano. (⏱ 10 min)\n2. Soffriggeteli nell'olio e rosolate la carne, sgranandola. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Tritate cipolla, carota e sedano."
+        },
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Soffriggeteli nell'olio e rosolate la carne, sgranandola."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Sfumate con il vino, unite passata, sale e pepe. Cuocete a fuoco dolce, coperchio socchiuso. Intanto accendete il forno statico a 180 °C. (⏱ 45 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 45,
+          "time": "45 min",
+          "text": "Sfumate con il vino, unite passata, sale e pepe. Cuocete a fuoco dolce, coperchio socchiuso. Intanto accendete il forno statico a 180 °C."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Besciamella: sciogliete il burro, tostate la farina, unite il latte tiepido mescolando. Noce moscata e sale. (⏱ 12 min)\n5. Componete 3 strati di sfoglie, ragù, besciamella e parmigiano. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 12,
+          "time": "12 min",
+          "text": "Besciamella: sciogliete il burro, tostate la farina, unite il latte tiepido mescolando. Noce moscata e sale."
+        },
+        {
+          "n": 5,
+          "kind": "prep",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Componete 3 strati di sfoglie, ragù, besciamella e parmigiano."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "6. Coprite con alluminio e cuocete in forno statico a 180 °C: 30 minuti coperte, 10 scoperte. (⏱ 40 min)\n7. Lasciate riposare prima di tagliare. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 6,
+          "kind": "cook",
+          "minutes": 40,
+          "time": "40 min",
+          "text": "Coprite con alluminio e cuocete in forno statico a 180 °C: 30 minuti coperte, 10 scoperte."
+        },
+        {
+          "n": 7,
+          "kind": "rest",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Lasciate riposare prima di tagliare."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nMettete un velo di besciamella sul fondo della teglia: le sfoglie non si attaccano.\nL'errore da evitare\nNon risparmiate il sugo: con le sfoglie secche serve liquido a sufficienza, altrimenti restano dure.\nConservazione\nNon cotte: 1 giorno in frigo o 2 mesi in freezer (scongelate in frigo la notte prima). Cotte: 3 giorni in frigo.",
+      "items": {
+        "tip": "Mettete un velo di besciamella sul fondo della teglia: le sfoglie non si attaccano.",
+        "error": "Non risparmiate il sugo: con le sfoglie secche serve liquido a sufficienza, altrimenti restano dure.",
+        "storage": "Non cotte: 1 giorno in frigo o 2 mesi in freezer (scongelate in frigo la notte prima). Cotte: 3 giorni in frigo."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Le lasagne di Natale si fanno prima, così il giorno della festa ti godi la tavola 🍝\nRagù, besciamella e parmigiano in tre strati: le assembli oggi, le tieni in frigo o in freezer e le inforni quando serve.\nSalvale per organizzare il pranzo 🔖\nTu le fai con la besciamella o solo con ragù e formaggio? Scrivilo nei commenti!",
+  "caption_tiktok": "Lasagne al ragù da fare in anticipo 🍝 assemblale oggi, infornale a Natale. Zero stress! Salvale 🔖 Con besciamella o senza?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#lasagne",
+    "#primipiatti",
+    "#ricettedinatale",
+    "#pranzodinatale",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "a generous slice of baked lasagna with visible layers of meat ragù and béchamel lifted from a ceramic baking dish, golden bubbly cheese top, gentle steam; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

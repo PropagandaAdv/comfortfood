@@ -1,0 +1,211 @@
+{
+  "number": 11,
+  "date": "2026-12-23",
+  "weekday": "mercoledì",
+  "title": "Tronchetto di Natale",
+  "slug": "tronchetto-di-natale",
+  "category": "dolce",
+  "base": "rotolo",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 40,
+    "cook": 12,
+    "rest": 80,
+    "total": 132
+  },
+  "servings": 8,
+  "servings_label": "8 fette",
+  "difficulty": "Media",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il tronchetto che fa figura senza stress",
+      "title": "Tronchetto di Natale",
+      "badge": "⏱ 2 h 12 min · Media",
+      "text": "Il tronchetto che fa figura senza stress\nTronchetto di Natale\n⏱ 2 h 12 min · Media"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 40 min\nCottura: 12 min\nRiposo: 1 h 20 min\nPorzioni: 8 fette\nDifficoltà: Media\nTempo totale: 2 h 12 min",
+      "items": {
+        "prep": "40 min",
+        "cook": "12 min",
+        "rest": "1 h 20 min",
+        "servings": "8 fette",
+        "difficulty": "Media",
+        "total": "2 h 12 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 8 fette\n4 · uova a temperatura ambiente\n120 g · zucchero\n80 g · farina 00\n20 g · cacao amaro in polvere\n1 g · sale\n250 ml · panna fresca da montare (farcia)\n100 g · crema spalmabile alle nocciole\n150 g · cioccolato fondente\n100 ml · panna fresca (ganache)\nTeglia 30×40 cm con carta forno. Forno statico a 180 °C: accendetelo prima di stendere l'impasto.",
+      "items": [
+        {
+          "qty": "4",
+          "name": "uova a temperatura ambiente",
+          "kw": [
+            "uova"
+          ]
+        },
+        {
+          "qty": "120 g",
+          "name": "zucchero",
+          "kw": [
+            "zucchero"
+          ]
+        },
+        {
+          "qty": "80 g",
+          "name": "farina 00",
+          "kw": [
+            "farina"
+          ]
+        },
+        {
+          "qty": "20 g",
+          "name": "cacao amaro in polvere",
+          "kw": [
+            "cacao"
+          ]
+        },
+        {
+          "qty": "1 g",
+          "name": "sale",
+          "kw": [
+            "sale"
+          ]
+        },
+        {
+          "qty": "250 ml",
+          "name": "panna fresca da montare (farcia)",
+          "kw": [
+            "panna"
+          ]
+        },
+        {
+          "qty": "100 g",
+          "name": "crema spalmabile alle nocciole",
+          "kw": [
+            "crema spalmabile"
+          ]
+        },
+        {
+          "qty": "150 g",
+          "name": "cioccolato fondente",
+          "kw": [
+            "cioccolato"
+          ]
+        },
+        {
+          "qty": "100 ml",
+          "name": "panna fresca (ganache)",
+          "kw": [
+            "panna"
+          ]
+        }
+      ],
+      "note": "Teglia 30×40 cm con carta forno. Forno statico a 180 °C: accendetelo prima di stendere l'impasto."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Montate uova, zucchero e sale finché triplicano. Incorporate farina e cacao setacciati, dal basso verso l'alto. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Montate uova, zucchero e sale finché triplicano. Incorporate farina e cacao setacciati, dal basso verso l'alto."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Stendete su teglia 30×40 con carta forno e cuocete in forno statico a 180 °C. (⏱ 12 min)\n3. Arrotolatelo con un canovaccio e lasciatelo raffreddare. (⏱ 20 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 12,
+          "time": "12 min",
+          "text": "Stendete su teglia 30×40 con carta forno e cuocete in forno statico a 180 °C."
+        },
+        {
+          "n": 3,
+          "kind": "rest",
+          "minutes": 20,
+          "time": "20 min",
+          "text": "Arrotolatelo con un canovaccio e lasciatelo raffreddare."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Montate la panna con la crema spalmabile, farcite il rotolo srotolato e riarrotolatelo. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "prep",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Montate la panna con la crema spalmabile, farcite il rotolo srotolato e riarrotolatelo."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Sciogliete il cioccolato nella panna calda, ricoprite il tronchetto e rigate con una forchetta. (⏱ 10 min)\n6. Lasciate rassodare in frigorifero. (⏱ 1 h)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Sciogliete il cioccolato nella panna calda, ricoprite il tronchetto e rigate con una forchetta."
+        },
+        {
+          "n": 6,
+          "kind": "rest",
+          "minutes": 60,
+          "time": "1 h",
+          "text": "Lasciate rassodare in frigorifero."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nArrotolate il biscotto ancora tiepido con il canovaccio: poi si srotola senza spaccarsi.\nL'errore da evitare\nNon cuocete troppo il biscotto: deve restare morbido e appena dorato, altrimenti si crepa.\nConservazione\n3 giorni in frigorifero, coperto. Toglietelo 15 minuti prima di servire.",
+      "items": {
+        "tip": "Arrotolate il biscotto ancora tiepido con il canovaccio: poi si srotola senza spaccarsi.",
+        "error": "Non cuocete troppo il biscotto: deve restare morbido e appena dorato, altrimenti si crepa.",
+        "storage": "3 giorni in frigorifero, coperto. Toglietelo 15 minuti prima di servire."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il tronchetto di Natale è più facile di quanto sembri 🪵\nUn biscotto soffice arrotolato, una crema di panna e nocciole e una copertura di cioccolato rigata a forchetta. Si prepara il giorno prima e il giorno dopo è ancora più buono.\nSalvalo per il dolce delle feste 🔖\nLo decori con zucchero a velo o con una foglia di agrifoglio? Scrivilo qui sotto!",
+  "caption_tiktok": "Tronchetto di Natale 🪵 biscotto soffice, crema alle nocciole e cioccolato. Si fa il giorno prima! Salvalo 🔖 Con o senza decorazioni?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#tronchettodinatale",
+    "#dolcinatalizi",
+    "#dolcidinatale",
+    "#ricettedinatale",
+    "#dessert",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "a chocolate Yule log (tronchetto di Natale) covered with chocolate ganache with fork lines, one slice cut to show the spiral cream filling, light dusting of powdered sugar, on a wooden board with a small pine branch; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}
