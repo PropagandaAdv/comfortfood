@@ -28,7 +28,7 @@ const css = (fmt) => `
 ${fontCss}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:${fmt.h}px;overflow:hidden;background:${C.olive}}
-body{font-family:'Montserrat',sans-serif;color:${C.cream};font-size:38px;line-height:1.38;position:relative}
+body{font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1;font-family:'Montserrat',sans-serif;color:${C.cream};font-size:38px;line-height:1.38;position:relative}
 .bg{position:absolute;inset:0;background:${C.olive}}
 .bg::after{content:'';position:absolute;inset:0;opacity:.10;mix-blend-mode:multiply;
  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
@@ -55,7 +55,7 @@ h2{font-family:'Playfair Display',serif;font-weight:900;font-size:84px;line-heig
 /* scheda */
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;flex:1;max-height:900px}
 .grid .card{display:flex;flex-direction:column;justify-content:center;gap:10px}
-.grid .v{font-family:'Playfair Display',serif;font-weight:900;font-size:76px;line-height:1.05;color:${C.mustard}}
+.grid .v{font-family:'Playfair Display',serif;font-weight:900;font-size:64px;line-height:1.05;color:${C.mustard}}
 .grid .lbl{color:${C.cream}}
 .grid .tot{grid-column:1/3;background:${C.mustard}}
 .grid .tot .v{color:${C.dark}} .grid .tot .lbl{color:${C.dark}}
@@ -65,6 +65,9 @@ h2{font-family:'Playfair Display',serif;font-weight:900;font-size:84px;line-heig
 .ing .r:last-child{border-bottom:0}
 .ing .q{font-weight:900;width:190px;flex:none;font-size:40px;white-space:nowrap}
 .ing .n{font-weight:400;font-size:38px;line-height:1.25}
+.ing.f1 .r{padding:9px 0}.ing.f1 .n,.ing.f1 .q{font-size:36px}.ing.f1 .q{width:170px}
+.ing.f2 .r{padding:4px 0}.ing.f2 .n,.ing.f2 .q{font-size:34px}.ing.f2 .q{width:160px}
+.ing.f3{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;padding:14px 36px}.ing.f3 .r{flex-direction:column;gap:0;padding:8px 0}.ing.f3 .n,.ing.f3 .q{font-size:34px;width:auto}
 .note{margin-top:22px;font-size:34px;font-weight:700}
 /* passaggio */
 .stp{display:flex;flex-direction:column;gap:28px;flex:1;min-height:0}
@@ -112,7 +115,8 @@ function slideHtml(fmt, s, i) {
         <div class="sw">Scorri per la ricetta →</div>`, `<div class="photo"></div><div class="shade"></div>`);
     case 'scheda': {
       const it = s.items;
-      const cells = [['Preparazione', it.prep], ['Cottura', it.cook]];
+      const cells = [['Preparazione', it.prep]];
+      if (it.cook && it.cook !== '0 min') cells.push(['Cottura', it.cook]);
       if (it.rest) cells.push(['Riposo', it.rest]);
       cells.push(['Porzioni', it.servings], ['Difficoltà', it.difficulty]);
       const html = cells.map(([l, v]) => `<div class="card"><div class="lbl">${l}</div><div class="v">${esc(v)}</div></div>`).join('');
@@ -193,6 +197,7 @@ const qa = () => {
       const f = path.join(BUILD, `${name}-${String(k + 1).padStart(2, '0')}.html`);
       fs.writeFileSync(f, html);
       await page.goto('file://' + f); await page.evaluate(() => document.fonts.ready);
+      await page.evaluate(() => { const ing = document.querySelector('.ing'); if (!ing) return; const m = document.querySelector('.main'); for (const c of ['f1', 'f2', 'f3']) { if (m.scrollHeight <= m.clientHeight) break; ing.classList.remove('f1', 'f2', 'f3'); ing.classList.add(c); } });
       const r = await page.evaluate(qa);
       report.push({ fmt: name, slide: k + 1, type: post.slides[k].type, ...r });
       await page.screenshot({ path: path.join(dir, `${String(k + 1).padStart(2, '0')}.png`) });
