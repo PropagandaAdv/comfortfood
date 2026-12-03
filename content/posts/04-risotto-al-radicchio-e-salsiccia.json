@@ -1,0 +1,209 @@
+{
+  "number": 4,
+  "date": "2026-12-07",
+  "weekday": "lunedì",
+  "title": "Risotto al radicchio e salsiccia",
+  "slug": "risotto-al-radicchio-e-salsiccia",
+  "category": "primo",
+  "base": "riso",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 10,
+    "cook": 26,
+    "rest": 2,
+    "total": 38
+  },
+  "servings": 4,
+  "servings_label": "4 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il risotto cremoso delle sere di dicembre",
+      "title": "Risotto al radicchio e salsiccia",
+      "badge": "⏱ 38 min · Facile",
+      "text": "Il risotto cremoso delle sere di dicembre\nRisotto al radicchio e salsiccia\n⏱ 38 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 10 min\nCottura: 26 min\nRiposo: 2 min\nPorzioni: 4 porzioni\nDifficoltà: Facile\nTempo totale: 38 min",
+      "items": {
+        "prep": "10 min",
+        "cook": "26 min",
+        "rest": "2 min",
+        "servings": "4 porzioni",
+        "difficulty": "Facile",
+        "total": "38 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 4 porzioni\n320 g · riso carnaroli\n250 g · radicchio rosso\n200 g · salsiccia fresca\n1 · cipolla (80 g)\n100 ml · vino rosso secco\n1000 ml · brodo vegetale caldo\n20 ml · olio extravergine d'oliva\n30 g · burro\n40 g · parmigiano grattugiato\nq.b. · sale e pepe",
+      "items": [
+        {
+          "qty": "320 g",
+          "name": "riso carnaroli",
+          "kw": [
+            "riso"
+          ]
+        },
+        {
+          "qty": "250 g",
+          "name": "radicchio rosso",
+          "kw": [
+            "radicchio"
+          ]
+        },
+        {
+          "qty": "200 g",
+          "name": "salsiccia fresca",
+          "kw": [
+            "salsiccia"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "cipolla (80 g)",
+          "kw": [
+            "cipolla"
+          ]
+        },
+        {
+          "qty": "100 ml",
+          "name": "vino rosso secco",
+          "kw": [
+            "vino"
+          ]
+        },
+        {
+          "qty": "1000 ml",
+          "name": "brodo vegetale caldo",
+          "kw": [
+            "brodo"
+          ]
+        },
+        {
+          "qty": "20 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "burro",
+          "kw": [
+            "burro"
+          ]
+        },
+        {
+          "qty": "40 g",
+          "name": "parmigiano grattugiato",
+          "kw": [
+            "parmigiano"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepe"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Tritate la cipolla, tagliate il radicchio a listarelle e sgranate la salsiccia togliendo il budello. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Tritate la cipolla, tagliate il radicchio a listarelle e sgranate la salsiccia togliendo il budello."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Soffriggete la cipolla nell'olio, unite salsiccia e radicchio e cuocete a fuoco medio. (⏱ 8 min)\n3. Aggiungete il riso, tostatelo e sfumate con il vino. (⏱ 2 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Soffriggete la cipolla nell'olio, unite salsiccia e radicchio e cuocete a fuoco medio."
+        },
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 2,
+          "time": "2 min",
+          "text": "Aggiungete il riso, tostatelo e sfumate con il vino."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Cuocete il riso aggiungendo il brodo caldo poco alla volta, mescolando spesso. Regolate di sale e pepe. (⏱ 16 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 16,
+          "time": "16 min",
+          "text": "Cuocete il riso aggiungendo il brodo caldo poco alla volta, mescolando spesso. Regolate di sale e pepe."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Spegnete, mantecate con burro e parmigiano, coprite e lasciate riposare. Servite subito. (⏱ 2 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 2,
+          "time": "2 min",
+          "text": "Spegnete, mantecate con burro e parmigiano, coprite e lasciate riposare. Servite subito."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nAggiungete il brodo sempre caldo: il riso non si ferma e resta cremoso.\nL'errore da evitare\nNon lavate il riso e non coprite il radicchio di brodo troppo presto: perderebbe l'amido e il sapore.\nConservazione\nMeglio subito. Il giorno dopo, scaldate con un mestolo di brodo; sconsigliato congelare.",
+      "items": {
+        "tip": "Aggiungete il brodo sempre caldo: il riso non si ferma e resta cremoso.",
+        "error": "Non lavate il riso e non coprite il radicchio di brodo troppo presto: perderebbe l'amido e il sapore.",
+        "storage": "Meglio subito. Il giorno dopo, scaldate con un mestolo di brodo; sconsigliato congelare."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Radicchio, salsiccia e un risotto che si mantecca fuori dal fuoco: il primo della domenica che mette tutti d'accordo 🍚\nSapori decisi, ingredienti da supermercato e un trucco semplice per la cremosità.\nSalvalo per le sere fredde 🔖\nTu il radicchio lo ami o lo eviti? Raccontalo nei commenti!",
+  "caption_tiktok": "Risotto al radicchio e salsiccia 🍚 cremoso, saporito, pronto in 40 minuti. Salvalo! 🔖 Radicchio sì o no?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#risotto",
+    "#primipiatti",
+    "#ricettedinatale",
+    "#radicchio",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa"
+  ],
+  "cover_image_prompt": "a plate of creamy risotto with radicchio and crumbled sausage, glossy and steaming, grated parmesan on top, on a rustic wooden table with a linen napkin; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

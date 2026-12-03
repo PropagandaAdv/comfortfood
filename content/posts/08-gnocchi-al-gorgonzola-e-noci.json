@@ -1,0 +1,181 @@
+{
+  "number": 8,
+  "date": "2026-12-11",
+  "weekday": "venerdì",
+  "title": "Gnocchi al gorgonzola e noci",
+  "slug": "gnocchi-al-gorgonzola-e-noci",
+  "category": "primo",
+  "base": "patate",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 4,
+    "cook": 10,
+    "rest": 0,
+    "total": 14
+  },
+  "servings": 4,
+  "servings_label": "4 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Un primo cremoso pronto in quindici minuti",
+      "title": "Gnocchi al gorgonzola e noci",
+      "badge": "⏱ 14 min · Facile",
+      "text": "Un primo cremoso pronto in quindici minuti\nGnocchi al gorgonzola e noci\n⏱ 14 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 4 min\nCottura: 10 min\nPorzioni: 4 porzioni\nDifficoltà: Facile\nTempo totale: 14 min",
+      "items": {
+        "prep": "4 min",
+        "cook": "10 min",
+        "rest": null,
+        "servings": "4 porzioni",
+        "difficulty": "Facile",
+        "total": "14 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 4 porzioni\n600 g · gnocchi di patate freschi\n150 g · gorgonzola dolce\n150 ml · panna fresca\n40 g · noci sgusciate\n20 g · parmigiano grattugiato\nq.b. · sale e pepe",
+      "items": [
+        {
+          "qty": "600 g",
+          "name": "gnocchi di patate freschi",
+          "kw": [
+            "gnocchi"
+          ]
+        },
+        {
+          "qty": "150 g",
+          "name": "gorgonzola dolce",
+          "kw": [
+            "gorgonzola"
+          ]
+        },
+        {
+          "qty": "150 ml",
+          "name": "panna fresca",
+          "kw": [
+            "panna"
+          ]
+        },
+        {
+          "qty": "40 g",
+          "name": "noci sgusciate",
+          "kw": [
+            "noci"
+          ]
+        },
+        {
+          "qty": "20 g",
+          "name": "parmigiano grattugiato",
+          "kw": [
+            "parmigiano"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepe"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Tritate grossolanamente le noci. (⏱ 3 min)\n2. Sciogliete gorgonzola a pezzi e panna in un tegame a fuoco dolce, mescolando. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 3,
+          "time": "3 min",
+          "text": "Tritate grossolanamente le noci."
+        },
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Sciogliete gorgonzola a pezzi e panna in un tegame a fuoco dolce, mescolando."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Cuocete gli gnocchi in acqua salata: sono pronti quando salgono a galla. Scolateli tenendo un po' d'acqua. (⏱ 3 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 3,
+          "time": "3 min",
+          "text": "Cuocete gli gnocchi in acqua salata: sono pronti quando salgono a galla. Scolateli tenendo un po' d'acqua."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Saltate gli gnocchi nella crema con un mestolino d'acqua di cottura, mescolando con delicatezza. (⏱ 2 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 2,
+          "time": "2 min",
+          "text": "Saltate gli gnocchi nella crema con un mestolino d'acqua di cottura, mescolando con delicatezza."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Servite con noci, parmigiano e una macinata di pepe. (⏱ 1 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "prep",
+          "minutes": 1,
+          "time": "1 min",
+          "text": "Servite con noci, parmigiano e una macinata di pepe."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nUsate gorgonzola dolce: scioglie meglio e la crema resta delicata.\nL'errore da evitare\nNon fate bollire la crema: il formaggio si separa. Fuoco dolce e mescolate.\nConservazione\nMeglio subito. Il giorno dopo si scaldano in padella con un goccio di latte.",
+      "items": {
+        "tip": "Usate gorgonzola dolce: scioglie meglio e la crema resta delicata.",
+        "error": "Non fate bollire la crema: il formaggio si separa. Fuoco dolce e mescolate.",
+        "storage": "Meglio subito. Il giorno dopo si scaldano in padella con un goccio di latte."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Gnocchi morbidi, crema di gorgonzola e noci croccanti: il primo che sembra elaborato ma si fa in 15 minuti 🧀\nPerfetto per una cena improvvisata nei giorni prima delle feste.\nSalvalo per quando hai poco tempo 🔖\nGorgonzola dolce o piccante? Scrivilo nei commenti!",
+  "caption_tiktok": "Gnocchi al gorgonzola e noci 🧀 cremosi, pronti in 15 minuti. Salvali! 🔖 Gorgonzola dolce o piccante?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#gnocchi",
+    "#gorgonzola",
+    "#primipiatti",
+    "#ricettedinatale",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa"
+  ],
+  "cover_image_prompt": "a bowl of potato gnocchi in a creamy gorgonzola sauce topped with chopped walnuts and black pepper, on a rustic wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

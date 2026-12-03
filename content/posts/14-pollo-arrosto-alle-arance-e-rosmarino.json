@@ -1,0 +1,175 @@
+{
+  "number": 14,
+  "date": "2026-12-17",
+  "weekday": "giovedì",
+  "title": "Pollo arrosto alle arance e rosmarino",
+  "slug": "pollo-arrosto-alle-arance-e-rosmarino",
+  "category": "secondo",
+  "base": "pollo",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 10,
+    "cook": 50,
+    "rest": 5,
+    "total": 65
+  },
+  "servings": 4,
+  "servings_label": "4 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il pollo che profuma di agrumi e festa",
+      "title": "Pollo arrosto alle arance e rosmarino",
+      "badge": "⏱ 1 h 05 min · Facile",
+      "text": "Il pollo che profuma di agrumi e festa\nPollo arrosto alle arance e rosmarino\n⏱ 1 h 05 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 10 min\nCottura: 50 min\nRiposo: 5 min\nPorzioni: 4 porzioni\nDifficoltà: Facile\nTempo totale: 1 h 05 min",
+      "items": {
+        "prep": "10 min",
+        "cook": "50 min",
+        "rest": "5 min",
+        "servings": "4 porzioni",
+        "difficulty": "Facile",
+        "total": "1 h 05 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 4 porzioni\n4 · cosce di pollo con sovraccoscia (circa 1,2 kg)\n2 · arance non trattate\n2 · rametti di rosmarino\n2 · spicchi d'aglio\n40 ml · olio extravergine d'oliva\nq.b. · sale e pepe\nForno ventilato a 200 °C: accendetelo mentre preparate il pollo.",
+      "items": [
+        {
+          "qty": "4",
+          "name": "cosce di pollo con sovraccoscia (circa 1,2 kg)",
+          "kw": [
+            "cosce"
+          ]
+        },
+        {
+          "qty": "2",
+          "name": "arance non trattate",
+          "kw": [
+            "arancia"
+          ]
+        },
+        {
+          "qty": "2",
+          "name": "rametti di rosmarino",
+          "kw": [
+            "rosmarino"
+          ]
+        },
+        {
+          "qty": "2",
+          "name": "spicchi d'aglio",
+          "kw": [
+            "aglio"
+          ]
+        },
+        {
+          "qty": "40 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepe"
+          ]
+        }
+      ],
+      "note": "Forno ventilato a 200 °C: accendetelo mentre preparate il pollo."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. In teglia mettete le cosce con olio, aglio, rosmarino, il succo di un'arancia, sale e pepe. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "In teglia mettete le cosce con olio, aglio, rosmarino, il succo di un'arancia, sale e pepe."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Cuocete in forno ventilato a 200 °C. (⏱ 25 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 25,
+          "time": "25 min",
+          "text": "Cuocete in forno ventilato a 200 °C."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Girate le cosce, aggiungete l'altra arancia a fette e cuocete ancora in forno ventilato a 200 °C. (⏱ 25 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 25,
+          "time": "25 min",
+          "text": "Girate le cosce, aggiungete l'altra arancia a fette e cuocete ancora in forno ventilato a 200 °C."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Lasciate riposare nella teglia e irrorate con il sughetto. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "rest",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Lasciate riposare nella teglia e irrorate con il sughetto."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nIrrorate con il sughetto a metà cottura: la pelle diventa lucida e saporita.\nL'errore da evitare\nNon togliete il pollo se il succo è rosato: bucate con uno stecchino, il succo deve uscire chiaro.\nConservazione\n2 giorni in frigorifero, coperto. Scaldate in forno ventilato a 180 °C per 10 minuti.",
+      "items": {
+        "tip": "Irrorate con il sughetto a metà cottura: la pelle diventa lucida e saporita.",
+        "error": "Non togliete il pollo se il succo è rosato: bucate con uno stecchino, il succo deve uscire chiaro.",
+        "storage": "2 giorni in frigorifero, coperto. Scaldate in forno ventilato a 180 °C per 10 minuti."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Pelle dorata, carne tenera e il profumo di arancia e rosmarino: il pollo arrosto che porta i colori del Natale in tavola 🍊\nUna teglia, pochi ingredienti e il forno che fa tutto da solo.\nSalvalo per il pranzo della domenica 🔖\nLo accompagni con patate o con un'insalata? Scrivilo nei commenti!",
+  "caption_tiktok": "Pollo arrosto alle arance e rosmarino 🍊 una teglia, pelle dorata, profumo di festa. Salvalo! 🔖 Con patate o insalata?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#pollo",
+    "#polloarrosto",
+    "#secondipiatti",
+    "#ricettedinatale",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa"
+  ],
+  "cover_image_prompt": "roasted chicken legs with golden crispy skin, orange slices and rosemary sprigs in a baking dish, sauce glistening, on a wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

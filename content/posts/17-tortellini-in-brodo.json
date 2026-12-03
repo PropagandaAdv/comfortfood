@@ -1,0 +1,182 @@
+{
+  "number": 17,
+  "date": "2026-12-20",
+  "weekday": "domenica",
+  "title": "Tortellini in brodo",
+  "slug": "tortellini-in-brodo",
+  "category": "primo",
+  "base": "pasta ripiena",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 16,
+    "cook": 124,
+    "rest": 0,
+    "total": 140
+  },
+  "servings": 6,
+  "servings_label": "6 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il brodo di Natale si prepara in anticipo",
+      "title": "Tortellini in brodo",
+      "badge": "⏱ 2 h 20 min · Facile",
+      "text": "Il brodo di Natale si prepara in anticipo\nTortellini in brodo\n⏱ 2 h 20 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 16 min\nCottura: 2 h 04 min\nPorzioni: 6 porzioni\nDifficoltà: Facile\nTempo totale: 2 h 20 min",
+      "items": {
+        "prep": "16 min",
+        "cook": "2 h 04 min",
+        "rest": null,
+        "servings": "6 porzioni",
+        "difficulty": "Facile",
+        "total": "2 h 20 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 6 porzioni\n500 g · muscolo di manzo\n1 · cipolla (100 g), 1 carota (80 g), 1 costa di sedano (50 g)\n2,5 l · acqua fredda\n500 g · tortellini freschi\n40 g · parmigiano grattugiato\nq.b. · sale",
+      "items": [
+        {
+          "qty": "500 g",
+          "name": "muscolo di manzo",
+          "kw": [
+            "carne"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "cipolla (100 g), 1 carota (80 g), 1 costa di sedano (50 g)",
+          "kw": [
+            "verdure"
+          ]
+        },
+        {
+          "qty": "2,5 l",
+          "name": "acqua fredda",
+          "kw": [
+            "acqua"
+          ]
+        },
+        {
+          "qty": "500 g",
+          "name": "tortellini freschi",
+          "kw": [
+            "tortellini"
+          ]
+        },
+        {
+          "qty": "40 g",
+          "name": "parmigiano grattugiato",
+          "kw": [
+            "parmigiano"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale",
+          "kw": [
+            "salate"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Mettete in pentola la carne, le verdure intere e l'acqua fredda. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Mettete in pentola la carne, le verdure intere e l'acqua fredda."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Portate a bollore, schiumate e cuocete a fuoco dolce con il coperchio socchiuso. (⏱ 2 h)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 120,
+          "time": "2 h",
+          "text": "Portate a bollore, schiumate e cuocete a fuoco dolce con il coperchio socchiuso."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Filtrate il brodo, salatelo e rimettetelo sul fuoco fino a bollore. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Filtrate il brodo, salatelo e rimettetelo sul fuoco fino a bollore."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Cuocete i tortellini nel brodo bollente. Attenzione: schizza. (⏱ 4 min)\n5. Servite con il parmigiano. (⏱ 1 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 4,
+          "time": "4 min",
+          "text": "Cuocete i tortellini nel brodo bollente. Attenzione: schizza."
+        },
+        {
+          "n": 5,
+          "kind": "prep",
+          "minutes": 1,
+          "time": "1 min",
+          "text": "Servite con il parmigiano."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nPreparate il brodo il giorno prima: il grasso si raffredda in superficie e si toglie facilmente.\nL'errore da evitare\nNon fate bollire forte il brodo: si intorbidisce. Deve sobbollire appena.\nConservazione\nBrodo: 3 giorni in frigorifero o 3 mesi in freezer. I tortellini si cuociono sempre al momento.",
+      "items": {
+        "tip": "Preparate il brodo il giorno prima: il grasso si raffredda in superficie e si toglie facilmente.",
+        "error": "Non fate bollire forte il brodo: si intorbidisce. Deve sobbollire appena.",
+        "storage": "Brodo: 3 giorni in frigorifero o 3 mesi in freezer. I tortellini si cuociono sempre al momento."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il brodo di Natale è il piatto della tradizione: caldo, limpido e profumato 🥣\nSi prepara in anticipo, anche il giorno prima, e il giorno della festa basta cuocere i tortellini.\nSalvalo per la tavola di Natale 🔖\nIn famiglia si mangiano in brodo o asciutti? Raccontacelo!",
+  "caption_tiktok": "Tortellini in brodo 🥣 il piatto di Natale che si prepara in anticipo. Salvalo! 🔖 In brodo o asciutti?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#tortellini",
+    "#tortelliniinbrodo",
+    "#primipiatti",
+    "#ricettedinatale",
+    "#pranzodinatale",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "a deep ceramic bowl of tortellini in clear golden broth, grated parmesan on the side, gentle steam, on a rustic wooden table with a linen napkin; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

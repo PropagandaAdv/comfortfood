@@ -1,0 +1,183 @@
+{
+  "number": 16,
+  "date": "2026-12-19",
+  "weekday": "sabato",
+  "title": "Crostata di marmellata con stelline",
+  "slug": "crostata-di-marmellata-con-stelline",
+  "category": "dolce",
+  "base": "pasta frolla",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 25,
+    "cook": 35,
+    "rest": 60,
+    "total": 120
+  },
+  "servings": 8,
+  "servings_label": "8 fette (teglia da 24 cm)",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "La crostata di Natale con le stelline",
+      "title": "Crostata di marmellata con stelline",
+      "badge": "⏱ 2 h · Facile",
+      "text": "La crostata di Natale con le stelline\nCrostata di marmellata con stelline\n⏱ 2 h · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 25 min\nCottura: 35 min\nRiposo: 1 h\nPorzioni: 8 fette (teglia da 24 cm)\nDifficoltà: Facile\nTempo totale: 2 h",
+      "items": {
+        "prep": "25 min",
+        "cook": "35 min",
+        "rest": "1 h",
+        "servings": "8 fette (teglia da 24 cm)",
+        "difficulty": "Facile",
+        "total": "2 h"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 8 fette (teglia da 24 cm)\n250 g · farina 00\n125 g · burro freddo\n100 g · zucchero\n1 · uovo\n1 g · sale\n300 g · marmellata di albicocche\nForno statico a 180 °C: accendetelo mentre l'impasto riposa.",
+      "items": [
+        {
+          "qty": "250 g",
+          "name": "farina 00",
+          "kw": [
+            "farina"
+          ]
+        },
+        {
+          "qty": "125 g",
+          "name": "burro freddo",
+          "kw": [
+            "burro"
+          ]
+        },
+        {
+          "qty": "100 g",
+          "name": "zucchero",
+          "kw": [
+            "zucchero"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "uovo",
+          "kw": [
+            "uovo"
+          ]
+        },
+        {
+          "qty": "1 g",
+          "name": "sale",
+          "kw": [
+            "sale"
+          ]
+        },
+        {
+          "qty": "300 g",
+          "name": "marmellata di albicocche",
+          "kw": [
+            "marmellata"
+          ]
+        }
+      ],
+      "note": "Forno statico a 180 °C: accendetelo mentre l'impasto riposa."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Lavorate velocemente farina, burro a pezzi, zucchero, uovo e sale in un panetto compatto. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Lavorate velocemente farina, burro a pezzi, zucchero, uovo e sale in un panetto compatto."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Avvolgete in pellicola e riponete in frigo. Intanto accendete il forno statico a 180 °C. (⏱ 30 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "rest",
+          "minutes": 30,
+          "time": "30 min",
+          "text": "Avvolgete in pellicola e riponete in frigo. Intanto accendete il forno statico a 180 °C."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Stendete 2/3 della frolla in teglia, bucate il fondo e spalmate la marmellata. Con il resto ritagliate le stelline e disponetele sopra. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Stendete 2/3 della frolla in teglia, bucate il fondo e spalmate la marmellata. Con il resto ritagliate le stelline e disponetele sopra."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Cuocete in forno statico a 180 °C finché i bordi sono dorati. (⏱ 35 min)\n5. Raffreddate completamente prima di tagliare. (⏱ 30 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 35,
+          "time": "35 min",
+          "text": "Cuocete in forno statico a 180 °C finché i bordi sono dorati."
+        },
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 30,
+          "time": "30 min",
+          "text": "Raffreddate completamente prima di tagliare."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nLavorate l'impasto il meno possibile e con il burro freddo: la frolla resta friabile.\nL'errore da evitare\nNon farcite con marmellata troppo liquida: se è fluida, scaldatela 2 minuti per addensarla.\nConservazione\n4 giorni a temperatura ambiente, sotto una campana o in una scatola di latta.",
+      "items": {
+        "tip": "Lavorate l'impasto il meno possibile e con il burro freddo: la frolla resta friabile.",
+        "error": "Non farcite con marmellata troppo liquida: se è fluida, scaldatela 2 minuti per addensarla.",
+        "storage": "4 giorni a temperatura ambiente, sotto una campana o in una scatola di latta."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "La crostata è il dolce di casa per eccellenza, e con le stelline di frolla diventa quello di Natale ⭐\nFrolla friabile, marmellata a scelta e un decoro che si fa con una formina. Anche per chi non ha mai fatto la frolla.\nSalvala per la merenda delle feste 🔖\nQuale marmellata scegli? Scrivilo nei commenti!",
+  "caption_tiktok": "Crostata di marmellata con stelline ⭐ frolla friabile, dolce di casa a prova di principiante. Salvala! 🔖 Quale marmellata?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#crostata",
+    "#dolcinatalizi",
+    "#ricettedinatale",
+    "#dolcifacili",
+    "#merenda",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "a jam tart with a golden shortcrust edge decorated with small star-shaped pastry cut-outs, one slice removed showing the apricot jam, on a wooden table with a linen cloth; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

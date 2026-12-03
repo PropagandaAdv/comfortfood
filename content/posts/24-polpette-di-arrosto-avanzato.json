@@ -1,0 +1,197 @@
+{
+  "number": 24,
+  "date": "2026-12-27",
+  "weekday": "domenica",
+  "title": "Polpette di arrosto avanzato",
+  "slug": "polpette-di-arrosto-avanzato",
+  "category": "riciclo avanzi",
+  "base": "avanzi di arrosto",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 20,
+    "cook": 20,
+    "rest": 0,
+    "total": 40
+  },
+  "servings": 4,
+  "servings_label": "4 porzioni (16 polpette)",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "L'arrosto avanzato diventa polpette tenerissime",
+      "title": "Polpette di arrosto avanzato",
+      "badge": "⏱ 40 min · Facile",
+      "text": "L'arrosto avanzato diventa polpette tenerissime\nPolpette di arrosto avanzato\n⏱ 40 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 20 min\nCottura: 20 min\nPorzioni: 4 porzioni (16 polpette)\nDifficoltà: Facile\nTempo totale: 40 min",
+      "items": {
+        "prep": "20 min",
+        "cook": "20 min",
+        "rest": null,
+        "servings": "4 porzioni (16 polpette)",
+        "difficulty": "Facile",
+        "total": "40 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 4 porzioni (16 polpette)\n400 g · arrosto avanzato (di maiale o di manzo)\n80 g · pane raffermo\n80 ml · latte\n1 · uovo\n40 g · parmigiano grattugiato\n10 g · prezzemolo tritato\n50 g · pangrattato\n15 ml · olio extravergine d'oliva\nq.b. · sale e pepe\nForno ventilato a 200 °C: accendetelo mentre preparate le polpette.",
+      "items": [
+        {
+          "qty": "400 g",
+          "name": "arrosto avanzato (di maiale o di manzo)",
+          "kw": [
+            "arrosto"
+          ]
+        },
+        {
+          "qty": "80 g",
+          "name": "pane raffermo",
+          "kw": [
+            "pane"
+          ]
+        },
+        {
+          "qty": "80 ml",
+          "name": "latte",
+          "kw": [
+            "latte"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "uovo",
+          "kw": [
+            "uovo"
+          ]
+        },
+        {
+          "qty": "40 g",
+          "name": "parmigiano grattugiato",
+          "kw": [
+            "parmigiano"
+          ]
+        },
+        {
+          "qty": "10 g",
+          "name": "prezzemolo tritato",
+          "kw": [
+            "prezzemolo"
+          ]
+        },
+        {
+          "qty": "50 g",
+          "name": "pangrattato",
+          "kw": [
+            "pangrattato"
+          ]
+        },
+        {
+          "qty": "15 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepe"
+          ]
+        }
+      ],
+      "note": "Forno ventilato a 200 °C: accendetelo mentre preparate le polpette."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Ammollate il pane nel latte e strizzatelo. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Ammollate il pane nel latte e strizzatelo."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Tritate l'arrosto e mescolatelo con pane, uovo, parmigiano, prezzemolo, sale e pepe. Formate 16 polpette. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Tritate l'arrosto e mescolatelo con pane, uovo, parmigiano, prezzemolo, sale e pepe. Formate 16 polpette."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Passatele nel pangrattato e mettetele su una teglia con carta forno, con un filo d'olio. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Passatele nel pangrattato e mettetele su una teglia con carta forno, con un filo d'olio."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Cuocete in forno ventilato a 200 °C, girandole a metà cottura. (⏱ 20 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 20,
+          "time": "20 min",
+          "text": "Cuocete in forno ventilato a 200 °C, girandole a metà cottura."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nSe l'impasto è molle, aggiungete un cucchiaio di pangrattato: le polpette si formano meglio.\nL'errore da evitare\nNon usate l'arrosto freddo di frigo senza tritarlo bene: restano pezzi duri nell'impasto.\nConservazione\n3 giorni in frigorifero in contenitore chiuso; 2 mesi in freezer da crude.",
+      "items": {
+        "tip": "Se l'impasto è molle, aggiungete un cucchiaio di pangrattato: le polpette si formano meglio.",
+        "error": "Non usate l'arrosto freddo di frigo senza tritarlo bene: restano pezzi duri nell'impasto.",
+        "storage": "3 giorni in frigorifero in contenitore chiuso; 2 mesi in freezer da crude."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il pranzo di Natale è finito ma l'arrosto no? Facciamone polpette 🥩\nTenere dentro, croccanti fuori e cotte in forno, senza fritto. Un secondo furbo per Santo Stefano o per il giorno dopo.\nSalvale per non sprecare niente 🔖\nIn casa tua avanza sempre l'arrosto? Scrivilo nei commenti!",
+  "caption_tiktok": "Arrosto avanzato? Polpette! 🥩 Tenere dentro, croccanti fuori, in forno. Zero sprechi. Salvale 🔖 Da voi avanza?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#riciclo",
+    "#avanzi",
+    "#polpette",
+    "#santostefano",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "baked golden meatballs made from leftover roast, a few cut open to show the tender interior, on a baking tray with parchment and fresh parsley, wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

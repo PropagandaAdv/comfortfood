@@ -1,0 +1,195 @@
+{
+  "number": 6,
+  "date": "2026-12-09",
+  "weekday": "mercoledì",
+  "title": "Cipolline in agrodolce",
+  "slug": "cipolline-in-agrodolce",
+  "category": "antipasto",
+  "base": "cipolline",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 12,
+    "cook": 33,
+    "rest": 30,
+    "total": 75
+  },
+  "servings": 6,
+  "servings_label": "6 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "L'antipasto di Natale che sa di nonna",
+      "title": "Cipolline in agrodolce",
+      "badge": "⏱ 1 h 15 min · Facile",
+      "text": "L'antipasto di Natale che sa di nonna\nCipolline in agrodolce\n⏱ 1 h 15 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 12 min\nCottura: 33 min\nRiposo: 30 min\nPorzioni: 6 porzioni\nDifficoltà: Facile\nTempo totale: 1 h 15 min",
+      "items": {
+        "prep": "12 min",
+        "cook": "33 min",
+        "rest": "30 min",
+        "servings": "6 porzioni",
+        "difficulty": "Facile",
+        "total": "1 h 15 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 6 porzioni\n600 g · cipolline borettane\n30 g · burro\n15 ml · olio extravergine d'oliva\n30 g · zucchero di canna\n60 ml · aceto balsamico\n100 ml · acqua\n2 · foglie di alloro\nq.b. · sale e pepe",
+      "items": [
+        {
+          "qty": "600 g",
+          "name": "cipolline borettane",
+          "kw": [
+            "cipolline"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "burro",
+          "kw": [
+            "burro"
+          ]
+        },
+        {
+          "qty": "15 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "zucchero di canna",
+          "kw": [
+            "zucchero"
+          ]
+        },
+        {
+          "qty": "60 ml",
+          "name": "aceto balsamico",
+          "kw": [
+            "aceto"
+          ]
+        },
+        {
+          "qty": "100 ml",
+          "name": "acqua",
+          "kw": [
+            "acqua"
+          ]
+        },
+        {
+          "qty": "2",
+          "name": "foglie di alloro",
+          "kw": [
+            "alloro"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "sale"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Scottate le cipolline in acqua bollente e scolatele. (⏱ 3 min)\n2. Quando sono tiepide, togliete la buccia e le radici. (⏱ 12 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "cook",
+          "minutes": 3,
+          "time": "3 min",
+          "text": "Scottate le cipolline in acqua bollente e scolatele."
+        },
+        {
+          "n": 2,
+          "kind": "prep",
+          "minutes": 12,
+          "time": "12 min",
+          "text": "Quando sono tiepide, togliete la buccia e le radici."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Rosolate le cipolline in olio e burro, a fuoco medio, mescolando. Attenzione: schizza. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Rosolate le cipolline in olio e burro, a fuoco medio, mescolando. Attenzione: schizza."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Aggiungete zucchero, aceto, acqua, alloro e sale. Coprite e cuocete a fuoco dolce finché sono tenere e lucide. (⏱ 25 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 25,
+          "time": "25 min",
+          "text": "Aggiungete zucchero, aceto, acqua, alloro e sale. Coprite e cuocete a fuoco dolce finché sono tenere e lucide."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Lasciatele raffreddare nel loro sugo: si servono tiepide o fredde. (⏱ 30 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 30,
+          "time": "30 min",
+          "text": "Lasciatele raffreddare nel loro sugo: si servono tiepide o fredde."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nScottate le cipolline prima di sbucciarle: la buccia viene via in un attimo.\nL'errore da evitare\nNon alzate la fiamma: lo zucchero brucia e l'agrodolce diventa amaro.\nConservazione\n5 giorni in frigorifero, in vasetto chiuso con il loro sugo. Sono ancora più buone il giorno dopo.",
+      "items": {
+        "tip": "Scottate le cipolline prima di sbucciarle: la buccia viene via in un attimo.",
+        "error": "Non alzate la fiamma: lo zucchero brucia e l'agrodolce diventa amaro.",
+        "storage": "5 giorni in frigorifero, in vasetto chiuso con il loro sugo. Sono ancora più buone il giorno dopo."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Un classico dell'antipasto di Natale che si fa con calma e con pochissimo: cipolline in agrodolce 🧅\nLucide, tenere, dolci e un po' acidule: stanno bene con salumi, formaggi e arrosti. E si preparano anche con due giorni di anticipo.\nSalvale per il menu delle feste 🔖\nLe servi calde o fredde? Dimmelo qui sotto!",
+  "caption_tiktok": "Cipolline in agrodolce 🧅 l'antipasto di Natale della nonna, si fa in anticipo. Salvale! 🔖 Calde o fredde?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#antipasti",
+    "#antipastidinatale",
+    "#cipolline",
+    "#agrodolce",
+    "#menudinatale",
+    "#cucinaitaliana",
+    "#ricettedicasa"
+  ],
+  "cover_image_prompt": "glossy sweet-and-sour borettane onions in a small ceramic dish with dark balsamic glaze and bay leaves, on a wooden board with a cream linen napkin; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

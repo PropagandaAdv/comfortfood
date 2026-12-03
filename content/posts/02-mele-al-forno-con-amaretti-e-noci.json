@@ -1,0 +1,189 @@
+{
+  "number": 2,
+  "date": "2026-12-05",
+  "weekday": "sabato",
+  "title": "Mele al forno con amaretti e noci",
+  "slug": "mele-al-forno-con-amaretti-e-noci",
+  "category": "dolce",
+  "base": "mele",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 20,
+    "cook": 40,
+    "rest": 10,
+    "total": 70
+  },
+  "servings": 4,
+  "servings_label": "4 porzioni (1 mela a testa)",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il dolce più semplice che profuma di festa",
+      "title": "Mele al forno con amaretti e noci",
+      "badge": "⏱ 1 h 10 min · Facile",
+      "text": "Il dolce più semplice che profuma di festa\nMele al forno con amaretti e noci\n⏱ 1 h 10 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 20 min\nCottura: 40 min\nRiposo: 10 min\nPorzioni: 4 porzioni (1 mela a testa)\nDifficoltà: Facile\nTempo totale: 1 h 10 min",
+      "items": {
+        "prep": "20 min",
+        "cook": "40 min",
+        "rest": "10 min",
+        "servings": "4 porzioni (1 mela a testa)",
+        "difficulty": "Facile",
+        "total": "1 h 10 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 4 porzioni (1 mela a testa)\n4 · mele renette (circa 800 g)\n80 g · amaretti secchi\n40 g · noci sgusciate\n40 g · miele\n20 g · burro\n2 g · cannella in polvere\n100 ml · acqua (per la teglia)\nForno statico a 180 °C: accendetelo mentre preparate il ripieno.",
+      "items": [
+        {
+          "qty": "4",
+          "name": "mele renette (circa 800 g)",
+          "kw": [
+            "mele"
+          ]
+        },
+        {
+          "qty": "80 g",
+          "name": "amaretti secchi",
+          "kw": [
+            "amaretti"
+          ]
+        },
+        {
+          "qty": "40 g",
+          "name": "noci sgusciate",
+          "kw": [
+            "noci"
+          ]
+        },
+        {
+          "qty": "40 g",
+          "name": "miele",
+          "kw": [
+            "miele"
+          ]
+        },
+        {
+          "qty": "20 g",
+          "name": "burro",
+          "kw": [
+            "burro"
+          ]
+        },
+        {
+          "qty": "2 g",
+          "name": "cannella in polvere",
+          "kw": [
+            "cannella"
+          ]
+        },
+        {
+          "qty": "100 ml",
+          "name": "acqua (per la teglia)",
+          "kw": [
+            "acqua"
+          ]
+        }
+      ],
+      "note": "Forno statico a 180 °C: accendetelo mentre preparate il ripieno."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Lavate le mele e togliete il torsolo senza bucare il fondo, per creare una cavità. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Lavate le mele e togliete il torsolo senza bucare il fondo, per creare una cavità."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Sbriciolate amaretti e noci, mescolateli con miele e cannella e riempite le mele. (⏱ 8 min)\n3. Mettetele in teglia, dividete il burro sopra e versate l'acqua sul fondo. (⏱ 2 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "prep",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Sbriciolate amaretti e noci, mescolateli con miele e cannella e riempite le mele."
+        },
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 2,
+          "time": "2 min",
+          "text": "Mettetele in teglia, dividete il burro sopra e versate l'acqua sul fondo."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Cuocete in forno statico a 180 °C finché le mele sono morbide e dorate. (⏱ 40 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "cook",
+          "minutes": 40,
+          "time": "40 min",
+          "text": "Cuocete in forno statico a 180 °C finché le mele sono morbide e dorate."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "5. Lasciate intiepidire e servite con il sughetto che si forma nella teglia. (⏱ 10 min)",
+      "items": [
+        {
+          "n": 5,
+          "kind": "rest",
+          "minutes": 10,
+          "time": "10 min",
+          "text": "Lasciate intiepidire e servite con il sughetto che si forma nella teglia."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nIncidete la buccia con un taglio tutto intorno: le mele non scoppiano in cottura.\nL'errore da evitare\nNon svuotate le mele fino in fondo: il ripieno e il sughetto colerebbero fuori.\nConservazione\n2 giorni in frigorifero, coperte. Scaldatele 10 minuti in forno ventilato a 160 °C.",
+      "items": {
+        "tip": "Incidete la buccia con un taglio tutto intorno: le mele non scoppiano in cottura.",
+        "error": "Non svuotate le mele fino in fondo: il ripieno e il sughetto colerebbero fuori.",
+        "storage": "2 giorni in frigorifero, coperte. Scaldatele 10 minuti in forno ventilato a 160 °C."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il dolce più facile dell'inverno: mele al forno con un ripieno croccante di amaretti, noci e miele 🍎\nUna teglia, pochi ingredienti e la casa che profuma di cannella. Si serve tiepido, anche con un cucchiaio di panna.\nSalvalo per quando hai poco tempo e voglia di coccole 🔖\nLe preferisci con la panna o da sole? Scrivilo nei commenti!",
+  "caption_tiktok": "Mele al forno con amaretti e noci 🍎 una teglia, pochi ingredienti, profumo di cannella. Salvale! 🔖 Con la panna o da sole?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#dolcifacili",
+    "#melealforno",
+    "#dolcinatalizi",
+    "#ricettefacili",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "four baked apples stuffed with crumbled amaretti and walnuts, caramelized honey syrup pooling in a ceramic baking dish, cinnamon sticks nearby, on a wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

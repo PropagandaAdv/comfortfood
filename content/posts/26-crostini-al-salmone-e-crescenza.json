@@ -1,0 +1,175 @@
+{
+  "number": 26,
+  "date": "2026-12-29",
+  "weekday": "martedì",
+  "title": "Crostini al salmone affumicato e crescenza",
+  "slug": "crostini-al-salmone-e-crescenza",
+  "category": "antipasto",
+  "base": "salmone",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 15,
+    "cook": 8,
+    "rest": 0,
+    "total": 23
+  },
+  "servings": 6,
+  "servings_label": "6 porzioni (12 crostini)",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "L'antipasto di Capodanno che non richiede cottura",
+      "title": "Crostini al salmone affumicato e crescenza",
+      "badge": "⏱ 23 min · Facile",
+      "text": "L'antipasto di Capodanno che non richiede cottura\nCrostini al salmone affumicato e crescenza\n⏱ 23 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 15 min\nCottura: 8 min\nPorzioni: 6 porzioni (12 crostini)\nDifficoltà: Facile\nTempo totale: 23 min",
+      "items": {
+        "prep": "15 min",
+        "cook": "8 min",
+        "rest": null,
+        "servings": "6 porzioni (12 crostini)",
+        "difficulty": "Facile",
+        "total": "23 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 6 porzioni (12 crostini)\n240 g · pane casereccio (12 fette da 1 cm)\n150 g · crescenza\n150 g · salmone affumicato\n1 · limone non trattato (scorza e 10 ml di succo)\n5 g · erba cipollina\nq.b. · sale e pepe\nForno ventilato a 200 °C: accendetelo prima di tostare il pane.",
+      "items": [
+        {
+          "qty": "240 g",
+          "name": "pane casereccio (12 fette da 1 cm)",
+          "kw": [
+            "pane"
+          ]
+        },
+        {
+          "qty": "150 g",
+          "name": "crescenza",
+          "kw": [
+            "crescenza"
+          ]
+        },
+        {
+          "qty": "150 g",
+          "name": "salmone affumicato",
+          "kw": [
+            "salmone"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "limone non trattato (scorza e 10 ml di succo)",
+          "kw": [
+            "limone"
+          ]
+        },
+        {
+          "qty": "5 g",
+          "name": "erba cipollina",
+          "kw": [
+            "erba cipollina"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "pepe"
+          ]
+        }
+      ],
+      "note": "Forno ventilato a 200 °C: accendetelo prima di tostare il pane."
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Tagliate il pane a fette da 1 cm. (⏱ 3 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 3,
+          "time": "3 min",
+          "text": "Tagliate il pane a fette da 1 cm."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Tostate le fette in forno ventilato a 200 °C finché sono dorate e croccanti. (⏱ 8 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 8,
+          "time": "8 min",
+          "text": "Tostate le fette in forno ventilato a 200 °C finché sono dorate e croccanti."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Mescolate crescenza, scorza e succo di limone, un pizzico di sale e pepe. (⏱ 5 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "prep",
+          "minutes": 5,
+          "time": "5 min",
+          "text": "Mescolate crescenza, scorza e succo di limone, un pizzico di sale e pepe."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Spalmate la crema sui crostini, adagiate il salmone e completate con l'erba cipollina. (⏱ 7 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "prep",
+          "minutes": 7,
+          "time": "7 min",
+          "text": "Spalmate la crema sui crostini, adagiate il salmone e completate con l'erba cipollina."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nPreparate le basi in anticipo e componete i crostini all'ultimo: restano croccanti.\nL'errore da evitare\nNon farcite i crostini con troppo anticipo: il pane si ammorbidisce.\nConservazione\nMeglio subito. Le basi tostate stanno 2 giorni in un contenitore chiuso.",
+      "items": {
+        "tip": "Preparate le basi in anticipo e componete i crostini all'ultimo: restano croccanti.",
+        "error": "Non farcite i crostini con troppo anticipo: il pane si ammorbidisce.",
+        "storage": "Meglio subito. Le basi tostate stanno 2 giorni in un contenitore chiuso."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il primo bicchiere di bollicine ha bisogno di un antipasto: crostini al salmone e crescenza 🥂\nCroccanti, freschi e pronti in 25 minuti. L'ideale per aprire il cenone di Capodanno senza stress.\nSalvali per la sera del 31 🔖\nCon quale bollicina li abbini? Scrivilo nei commenti!",
+  "caption_tiktok": "Crostini al salmone e crescenza 🥂 l'antipasto di Capodanno facile e chic. Salvali! 🔖 Con quali bollicine?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#capodanno",
+    "#antipasti",
+    "#crostini",
+    "#salmone",
+    "#cenonedicapodanno",
+    "#ricettefacili",
+    "#cucinaitaliana"
+  ],
+  "cover_image_prompt": "small crostini topped with creamy white cheese, folded smoked salmon, lemon zest and chives, arranged on a dark green plate (#384725) on a wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}

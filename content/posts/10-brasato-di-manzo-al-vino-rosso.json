@@ -1,0 +1,188 @@
+{
+  "number": 10,
+  "date": "2026-12-13",
+  "weekday": "domenica",
+  "title": "Brasato di manzo al vino rosso",
+  "slug": "brasato-di-manzo-al-vino-rosso",
+  "category": "secondo",
+  "base": "manzo",
+  "channels": [
+    "instagram",
+    "tiktok"
+  ],
+  "times": {
+    "prep": 15,
+    "cook": 165,
+    "rest": 15,
+    "total": 195
+  },
+  "servings": 6,
+  "servings_label": "6 porzioni",
+  "difficulty": "Facile",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Il brasato della domenica che profuma la casa",
+      "title": "Brasato di manzo al vino rosso",
+      "badge": "⏱ 3 h 15 min · Facile",
+      "text": "Il brasato della domenica che profuma la casa\nBrasato di manzo al vino rosso\n⏱ 3 h 15 min · Facile"
+    },
+    {
+      "type": "scheda",
+      "text": "Preparazione: 15 min\nCottura: 2 h 45 min\nRiposo: 15 min\nPorzioni: 6 porzioni\nDifficoltà: Facile\nTempo totale: 3 h 15 min",
+      "items": {
+        "prep": "15 min",
+        "cook": "2 h 45 min",
+        "rest": "15 min",
+        "servings": "6 porzioni",
+        "difficulty": "Facile",
+        "total": "3 h 15 min"
+      }
+    },
+    {
+      "type": "ingredienti",
+      "text": "Ingredienti · 6 porzioni\n1 kg · cappello del prete (o polpa di manzo)\n750 ml · vino rosso corposo\n1 · cipolla (100 g), 1 carota (80 g), 1 costa di sedano (50 g)\n2 · spicchi d'aglio\n2 · foglie di alloro e 1 rametto di rosmarino\n40 ml · olio extravergine d'oliva\n30 g · burro\nq.b. · sale e pepe",
+      "items": [
+        {
+          "qty": "1 kg",
+          "name": "cappello del prete (o polpa di manzo)",
+          "kw": [
+            "carne"
+          ]
+        },
+        {
+          "qty": "750 ml",
+          "name": "vino rosso corposo",
+          "kw": [
+            "vino"
+          ]
+        },
+        {
+          "qty": "1",
+          "name": "cipolla (100 g), 1 carota (80 g), 1 costa di sedano (50 g)",
+          "kw": [
+            "verdure"
+          ]
+        },
+        {
+          "qty": "2",
+          "name": "spicchi d'aglio",
+          "kw": [
+            "aglio"
+          ]
+        },
+        {
+          "qty": "2",
+          "name": "foglie di alloro e 1 rametto di rosmarino",
+          "kw": [
+            "erbe"
+          ]
+        },
+        {
+          "qty": "40 ml",
+          "name": "olio extravergine d'oliva",
+          "kw": [
+            "olio"
+          ]
+        },
+        {
+          "qty": "30 g",
+          "name": "burro",
+          "kw": [
+            "burro"
+          ]
+        },
+        {
+          "qty": "q.b.",
+          "name": "sale e pepe",
+          "kw": [
+            "salate"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "1. Legate la carne con lo spago, salatela e pepatela. Tritate cipolla, carota, sedano e aglio. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 1,
+          "kind": "prep",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Legate la carne con lo spago, salatela e pepatela. Tritate cipolla, carota, sedano e aglio."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "2. Rosolate la carne in olio e burro su tutti i lati. Attenzione: il grasso caldo schizza. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 2,
+          "kind": "cook",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Rosolate la carne in olio e burro su tutti i lati. Attenzione: il grasso caldo schizza."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "3. Aggiungete verdure, erbe e vino. Coprite e cuocete a fuoco dolcissimo, girando la carne ogni mezz'ora. (⏱ 2 h 30 min)",
+      "items": [
+        {
+          "n": 3,
+          "kind": "cook",
+          "minutes": 150,
+          "time": "2 h 30 min",
+          "text": "Aggiungete verdure, erbe e vino. Coprite e cuocete a fuoco dolcissimo, girando la carne ogni mezz'ora."
+        }
+      ]
+    },
+    {
+      "type": "passaggio",
+      "text": "4. Togliete lo spago, lasciate riposare, affettate e servite con il sugo passato. (⏱ 15 min)",
+      "items": [
+        {
+          "n": 4,
+          "kind": "rest",
+          "minutes": 15,
+          "time": "15 min",
+          "text": "Togliete lo spago, lasciate riposare, affettate e servite con il sugo passato."
+        }
+      ]
+    },
+    {
+      "type": "trucco",
+      "text": "Il trucco\nPassate il sugo al passaverdure o frullatelo: diventa una crema che avvolge ogni fetta.\nL'errore da evitare\nNon bucate la carne e non alzate la fiamma: si asciuga e il sugo brucia.\nConservazione\n4 giorni in frigorifero nel suo sugo (anche migliore il giorno dopo); 2 mesi in freezer.",
+      "items": {
+        "tip": "Passate il sugo al passaverdure o frullatelo: diventa una crema che avvolge ogni fetta.",
+        "error": "Non bucate la carne e non alzate la fiamma: si asciuga e il sugo brucia.",
+        "storage": "4 giorni in frigorifero nel suo sugo (anche migliore il giorno dopo); 2 mesi in freezer."
+      }
+    },
+    {
+      "type": "cta",
+      "text": "Salvala per quando ti serve 🔖 · Mandala a chi cucina con te · Segui @comfortfood per altre ricette di casa",
+      "items": [
+        "Salvala per quando ti serve 🔖",
+        "Mandala a chi cucina con te",
+        "Segui @comfortfood per altre ricette di casa"
+      ]
+    }
+  ],
+  "caption_ig": "Il brasato è la ricetta della pazienza: pochi gesti, tanto tempo e una casa che profuma di domenica 🍷\nUn pezzo di manzo, verdure e vino rosso: il resto lo fa la pentola. Il sugo è da scarpetta.\nSalvalo per il pranzo di Natale 🔖\nCon polenta, purè o pane? Scrivilo nei commenti!",
+  "caption_tiktok": "Brasato al vino rosso 🍷 pochi gesti, tanta pazienza, sugo da scarpetta. Salvalo! 🔖 Con polenta o purè?",
+  "step_quantity_exceptions": [],
+  "hashtags": [
+    "#brasato",
+    "#secondipiatti",
+    "#pranzodinatale",
+    "#ricettedinatale",
+    "#cucinaitaliana",
+    "#ricettedicasa",
+    "#comfortfood"
+  ],
+  "cover_image_prompt": "sliced braised beef in a dark glossy red wine sauce with soft carrots, on a rustic ceramic platter with rosemary, wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 4:5 composition with the dish in the upper two thirds and calm empty space in the lower third for text overlay"
+}
