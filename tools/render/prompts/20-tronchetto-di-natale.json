@@ -1,0 +1,40 @@
+{
+ "slug": "20-tronchetto-di-natale",
+ "items": [
+  {
+   "file": "cover.png",
+   "aspect": "9:16",
+   "prompt": "a chocolate Yule log (tronchetto di Natale) covered with chocolate ganache with fork lines, one slice cut to show the spiral cream filling, light dusting of powdered sugar, on a wooden board with a small pine branch; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 9:16 composition with the dish centred slightly above the middle, generous surrounding table surface above and below so it can be cropped to 4:5"
+  },
+  {
+   "file": "step-1.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Tronchetto di Natale\": Montate uova, zucchero e sale finché triplicano. Incorporate farina e cacao setacciati, dal basso verso l'alto. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-2.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Tronchetto di Natale\": Stendete su teglia × con carta forno e cuocete in forno statico a . One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-3.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Tronchetto di Natale\": Arrotolatelo con un canovaccio e lasciatelo raffreddare. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-4.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Tronchetto di Natale\": Montate la panna con la crema spalmabile, farcite il rotolo srotolato e riarrotolatelo. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-5.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Tronchetto di Natale\": Sciogliete il cioccolato nella panna calda, ricoprite il tronchetto e rigate con una forchetta. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-6.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Tronchetto di Natale\": Lasciate rassodare in frigorifero. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  }
+ ]
+}

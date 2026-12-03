@@ -1,0 +1,35 @@
+{
+ "slug": "16-crostata-di-marmellata-con-stelline",
+ "items": [
+  {
+   "file": "cover.png",
+   "aspect": "9:16",
+   "prompt": "a jam tart with a golden shortcrust edge decorated with small star-shaped pastry cut-outs, one slice removed showing the apricot jam, on a wooden table with a linen cloth; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 9:16 composition with the dish centred slightly above the middle, generous surrounding table surface above and below so it can be cropped to 4:5"
+  },
+  {
+   "file": "step-1.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Crostata di marmellata con stelline\": Lavorate velocemente farina, burro a pezzi, zucchero, uovo e sale in un panetto compatto. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-2.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Crostata di marmellata con stelline\": Avvolgete in pellicola e riponete in frigo. Intanto accendete il forno statico a . One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-3.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Crostata di marmellata con stelline\": Stendete / della frolla in teglia, bucate il fondo e spalmate la marmellata. Con il resto ritagliate le stelline e disponetele sopra. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-4.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Crostata di marmellata con stelline\": Cuocete in forno statico a finché i bordi sono dorati. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-5.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Crostata di marmellata con stelline\": Raffreddate completamente prima di tagliare. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  }
+ ]
+}

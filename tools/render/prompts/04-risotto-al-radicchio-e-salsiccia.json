@@ -1,0 +1,35 @@
+{
+ "slug": "04-risotto-al-radicchio-e-salsiccia",
+ "items": [
+  {
+   "file": "cover.png",
+   "aspect": "9:16",
+   "prompt": "a plate of creamy risotto with radicchio and crumbled sausage, glossy and steaming, grated parmesan on top, on a rustic wooden table with a linen napkin; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 9:16 composition with the dish centred slightly above the middle, generous surrounding table surface above and below so it can be cropped to 4:5"
+  },
+  {
+   "file": "step-1.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Risotto al radicchio e salsiccia\": Tritate la cipolla, tagliate il radicchio a listarelle e sgranate la salsiccia togliendo il budello. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-2.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Risotto al radicchio e salsiccia\": Soffriggete la cipolla nell'olio, unite salsiccia e radicchio e cuocete a fuoco medio. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-3.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Risotto al radicchio e salsiccia\": Aggiungete il riso, tostatelo e sfumate con il vino. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-4.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Risotto al radicchio e salsiccia\": Cuocete il riso aggiungendo il brodo caldo poco alla volta, mescolando spesso. Regolate di sale e pepe. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-5.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Risotto al radicchio e salsiccia\": Spegnete, mantecate con burro e parmigiano, coprite e lasciate riposare. Servite subito. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  }
+ ]
+}

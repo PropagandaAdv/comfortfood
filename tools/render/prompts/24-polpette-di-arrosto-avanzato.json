@@ -1,0 +1,30 @@
+{
+ "slug": "24-polpette-di-arrosto-avanzato",
+ "items": [
+  {
+   "file": "cover.png",
+   "aspect": "9:16",
+   "prompt": "baked golden meatballs made from leftover roast, a few cut open to show the tender interior, on a baking tray with parchment and fresh parsley, wooden table; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 9:16 composition with the dish centred slightly above the middle, generous surrounding table surface above and below so it can be cropped to 4:5"
+  },
+  {
+   "file": "step-1.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Polpette di arrosto avanzato\": Ammollate il pane nel latte e strizzatelo. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-2.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Polpette di arrosto avanzato\": Tritate l'arrosto e mescolatelo con pane, uovo, parmigiano, prezzemolo, sale e pepe. Formate polpette. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-3.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Polpette di arrosto avanzato\": Passatele nel pangrattato e mettetele su una teglia con carta forno, con un filo d'olio. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-4.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Polpette di arrosto avanzato\": Cuocete in forno ventilato a , girandole a metà cottura. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  }
+ ]
+}

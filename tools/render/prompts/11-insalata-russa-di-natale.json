@@ -1,0 +1,35 @@
+{
+ "slug": "11-insalata-russa-di-natale",
+ "items": [
+  {
+   "file": "cover.png",
+   "aspect": "9:16",
+   "prompt": "Italian insalata russa served in a ceramic bowl, diced potatoes, carrots and green peas with mayonnaise, garnished with thin gherkin slices, on a rustic table with a linen napkin; photorealistic food photography, 85mm lens, shallow depth of field, soft warm natural window light from the side, rustic wooden table and natural linen, appetizing and homemade, palette harmonised with olive green #566B3A, warm cream #F2E6CE, mustard yellow #E8A838 and deep green #384725; no people, no hands, no text, no logos, no brand packaging; vertical 9:16 composition with the dish centred slightly above the middle, generous surrounding table surface above and below so it can be cropped to 4:5"
+  },
+  {
+   "file": "step-1.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Insalata russa di Natale\": Tagliate patate e carote a cubetti da . One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-2.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Insalata russa di Natale\": Lessatele in acqua salata; unite i piselli negli ultimi . One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-3.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Insalata russa di Natale\": Scolate bene e lasciate raffreddare completamente, anche in frigo. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-4.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Insalata russa di Natale\": Tagliate i cetriolini e mescolate tutto con maionese, limone, sale e pepe. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  },
+  {
+   "file": "step-5.png",
+   "aspect": "1:1",
+   "prompt": "Flat graphic illustration, minimal geometric shapes, no outlines, solid cream background #F2E6CE, limited palette olive green #566B3A, dark green #384725, mustard yellow #E8A838 plus the natural colours of the ingredients. Cooking scene for the recipe \"Insalata russa di Natale\": Coprite e lasciate in frigorifero almeno un'ora: i sapori si amalgamano. One clear main subject, centered composition with generous margins, same simple style for every image. No text, no numbers, no letters, no labels, no people, no hands."
+  }
+ ]
+}
